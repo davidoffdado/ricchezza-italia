@@ -1,8 +1,12 @@
-# Ricchezza Italia
+# Le disuguaglianze economiche in Italia
+
+Sito: https://davidoffdado.github.io/ricchezza-italia/
 
 Portale su redditi, patrimoni e disuguaglianze in Italia: media, mediana, percentili, Gini e quote per ogni comune, provincia e regione, con calcolatori, serie storiche e una guida agli indici.
 
-Il sito è in `docs/` (HTML, CSS e JavaScript, nessuna libreria; caratteri Source Serif 4 e Source Sans 3, licenza OFL, in `docs/font/`). Si apre anche con un doppio clic su `docs/index.html`.
+Il sito è in `docs/` (HTML, CSS e JavaScript, nessuna libreria; caratteri con licenza OFL in `docs/font/`). Si apre anche con un doppio clic su `docs/index.html`.
+
+Pagine: `index` (home), `esplora` (mappa e porta d'ingresso a `quadro`, `territori`, `calcola`, `chi`, `poverta`, `tempo`), `metodo` e `guida`, `informazioni`, `storie` (con `notte`, `banconota`, `discesa`). Il menu è in `js/comune.js`, mappe e testi del metodo in `js/visivo.js`.
 
 ## Aggiornare i dati
 
