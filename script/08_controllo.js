@@ -1,0 +1,5 @@
+// Controllo: il calcolo in JavaScript del sito coincide con quello in R. Uso, dalla cartella del progetto: node script/08_controllo.js
+const p=require('path');const {distribuzione,patrimonio}=require(p.resolve("docs/js/distribuzione.js"));global.window={};for(const f of['italia','comuni'])eval(require('fs').readFileSync('docs/dati/'+f+'.js','utf8'));
+const I=window.ITALIA;const D=distribuzione(I.classi.IT,I.forma,I.tagli);console.log('IT',D.n,D.media,D.gini,D.q(.5),D.q(.9),D.q(.99),D.q(.999),D.L(.5),1-D.L(.99),D.rango(D.q(.7)),D.rango(D.q(.995)));
+let mx={};for(const c of window.COMUNI){const d=distribuzione(c[4],I.forma,I.tagli),s=c[3];const e={med:Math.abs(d.media/s[1]-1),p50:Math.abs(d.q(.5)/s[2]-1),g:s[3]==null?0:Math.abs(d.gini-s[3]),q1:s[9]==null?0:Math.abs(100-100*d.L(.99)-s[9])};for(const k in e)if(!(e[k]<=(mx[k]?.[0]??-1)))mx[k]=[e[k],c[1]]}console.log('scarto massimo R/JS',mx);
+const W=patrimonio(I.bce);console.log('patr',W.al,W.q(.5),W.q(.95),W.q(.99),W.L(.5),1-W.L(.95),1-W.L(.99),W.rango(300000),W.rango(W.q(.97)), I.bce.decimi)

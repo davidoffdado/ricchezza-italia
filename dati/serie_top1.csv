@@ -1,0 +1,953 @@
+concetto,gruppo,year,dato,media_euro2025,quota,soglia_euro2025
+patrimonio,bottom50,1980,stimato/esteso,18079,10.24,-190780.9
+patrimonio,bottom50,1981,stimato/esteso,20050.4,10.24,-211514.4
+patrimonio,bottom50,1982,stimato/esteso,20832.1,10.24,-219780.9
+patrimonio,bottom50,1983,stimato/esteso,20727.1,10.24,-218669.9
+patrimonio,bottom50,1984,stimato/esteso,20680,10.24,-218234.7
+patrimonio,bottom50,1985,stimato/esteso,20665.1,10.23,-218379
+patrimonio,bottom50,1986,stimato/esteso,21562.4,10.23,-228104.2
+patrimonio,bottom50,1987,stimato/esteso,22206.8,10.23,-235002.2
+patrimonio,bottom50,1988,stimato/esteso,22746.7,10.22,-240795.2
+patrimonio,bottom50,1989,stimato/esteso,25231.6,10.22,-267204.3
+patrimonio,bottom50,1990,stimato/esteso,28155.6,10.22,-298183.4
+patrimonio,bottom50,1991,stimato/esteso,30489.9,10.22,-322914.1
+patrimonio,bottom50,1992,stimato/esteso,33270.9,10.22,-352362.7
+patrimonio,bottom50,1993,stimato/esteso,35144,10.22,-372391.4
+patrimonio,bottom50,1994,stimato/esteso,34234.6,10.22,-363083.6
+patrimonio,bottom50,1995,"misurato (successioni, Acciari et al.)",33063.9,10.22,-350704.7
+patrimonio,bottom50,1996,"misurato (successioni, Acciari et al.)",32699.9,9.95,-372150.4
+patrimonio,bottom50,1997,"misurato (successioni, Acciari et al.)",33444,9.67,-408140.6
+patrimonio,bottom50,1998,"misurato (successioni, Acciari et al.)",34187.5,9.38,-447283.8
+patrimonio,bottom50,1999,"misurato (successioni, Acciari et al.)",34110.8,9.02,-448193.9
+patrimonio,bottom50,2000,"misurato (successioni, Acciari et al.)",33593.6,8.61,-444613.8
+patrimonio,bottom50,2001,"misurato (successioni, Acciari et al.)",29605.3,7.47,-528153.9
+patrimonio,bottom50,2002,"misurato (successioni, Acciari et al.)",25207.5,6.28,-615911.7
+patrimonio,bottom50,2003,"misurato (successioni, Acciari et al.)",27418.6,6.68,-635855.7
+patrimonio,bottom50,2004,"misurato (successioni, Acciari et al.)",29830.2,7.02,-661166.7
+patrimonio,bottom50,2005,"misurato (successioni, Acciari et al.)",29490.4,6.42,-657412.9
+patrimonio,bottom50,2006,"misurato (successioni, Acciari et al.)",28707,5.75,-650722.4
+patrimonio,bottom50,2007,"misurato (successioni, Acciari et al.)",26255.1,5.14,-751799.1
+patrimonio,bottom50,2008,"misurato (successioni, Acciari et al.)",22709.2,4.51,-829230.1
+patrimonio,bottom50,2009,"misurato (successioni, Acciari et al.)",18773.2,3.78,-869388.2
+patrimonio,bottom50,2010,"misurato (successioni, Acciari et al.)",14590.1,2.95,-903924.4
+patrimonio,bottom50,2011,"misurato (successioni, Acciari et al.)",11303.9,2.33,-982903.5
+patrimonio,bottom50,2012,"misurato (successioni, Acciari et al.)",7894.3,1.64,-1053031
+patrimonio,bottom50,2013,"misurato (successioni, Acciari et al.)",10020.8,2.09,-1035254.5
+patrimonio,bottom50,2014,"misurato (successioni, Acciari et al.)",11813.2,2.47,-986216.8
+patrimonio,bottom50,2015,"misurato (successioni, Acciari et al.)",12164.2,2.56,-1004888.4
+patrimonio,bottom50,2016,"misurato (successioni, Acciari et al.)",11880.3,2.54,-980207.6
+patrimonio,bottom50,2017,stimato/esteso,11699.5,2.52,-975341.5
+patrimonio,bottom50,2018,stimato/esteso,11535.6,2.52,-961591.6
+patrimonio,bottom50,2019,stimato/esteso,11509.9,2.52,-957215.2
+patrimonio,bottom50,2020,stimato/esteso,11650.6,2.52,-968875.7
+patrimonio,bottom50,2021,stimato/esteso,11968.6,2.54,-989644.6
+patrimonio,bottom50,2022,stimato/esteso,11836.9,2.54,-978970.8
+patrimonio,bottom50,2023,stimato/esteso,11430.9,2.54,-945267.5
+patrimonio,bottom50,2024,stimato/esteso,11667.4,2.54,-964872.3
+patrimonio,mid40,1980,stimato/esteso,95564.1,45.2,35563.6
+patrimonio,mid40,1981,stimato/esteso,106519.6,45.21,39443.1
+patrimonio,mid40,1982,stimato/esteso,110894.2,45.2,40980.5
+patrimonio,mid40,1983,stimato/esteso,110359.4,45.2,40774
+patrimonio,mid40,1984,stimato/esteso,110112.6,45.2,40680
+patrimonio,mid40,1985,stimato/esteso,109950.3,45.16,40643
+patrimonio,mid40,1986,stimato/esteso,114865.6,45.13,42401.5
+patrimonio,mid40,1987,stimato/esteso,118230.6,45.12,43666.4
+patrimonio,mid40,1988,stimato/esteso,121130.1,45.12,44725.7
+patrimonio,mid40,1989,stimato/esteso,134483,45.11,49608.5
+patrimonio,mid40,1990,stimato/esteso,150850.7,45.1,55357.2
+patrimonio,mid40,1991,stimato/esteso,161757,45.1,59946.3
+patrimonio,mid40,1992,stimato/esteso,176468.7,45.1,65414.3
+patrimonio,mid40,1993,stimato/esteso,186360.7,45.09,69091.3
+patrimonio,mid40,1994,stimato/esteso,181575.1,45.07,67293
+patrimonio,mid40,1995,"misurato (successioni, Acciari et al.)",175644.3,45.06,64990.7
+patrimonio,mid40,1996,"misurato (successioni, Acciari et al.)",176355.2,44.58,72713.9
+patrimonio,mid40,1997,"misurato (successioni, Acciari et al.)",183528.2,44.07,83541.8
+patrimonio,mid40,1998,"misurato (successioni, Acciari et al.)",190894.9,43.51,95372.7
+patrimonio,mid40,1999,"misurato (successioni, Acciari et al.)",199936.6,43.95,94983.5
+patrimonio,mid40,2000,"misurato (successioni, Acciari et al.)",207191.8,44.15,93361.8
+patrimonio,mid40,2001,"misurato (successioni, Acciari et al.)",189474.1,39.74,87341.2
+patrimonio,mid40,2002,"misurato (successioni, Acciari et al.)",170550.7,35.32,80320.1
+patrimonio,mid40,2003,"misurato (successioni, Acciari et al.)",170106.1,34.42,71589.5
+patrimonio,mid40,2004,"misurato (successioni, Acciari et al.)",169854.5,33.21,62647.8
+patrimonio,mid40,2005,"misurato (successioni, Acciari et al.)",199275.4,36.1,81023.2
+patrimonio,mid40,2006,"misurato (successioni, Acciari et al.)",232257.4,38.78,101796.9
+patrimonio,mid40,2007,"misurato (successioni, Acciari et al.)",244491.5,39.87,102577.5
+patrimonio,mid40,2008,"misurato (successioni, Acciari et al.)",247266.5,40.88,100977.3
+patrimonio,mid40,2009,"misurato (successioni, Acciari et al.)",242031.4,40.58,99426.9
+patrimonio,mid40,2010,"misurato (successioni, Acciari et al.)",234496.6,39.65,96581.9
+patrimonio,mid40,2011,"misurato (successioni, Acciari et al.)",230213.4,39.6,93188.8
+patrimonio,mid40,2012,"misurato (successioni, Acciari et al.)",225487.6,38.87,87106
+patrimonio,mid40,2013,"misurato (successioni, Acciari et al.)",228209.3,39.49,94544.8
+patrimonio,mid40,2014,"misurato (successioni, Acciari et al.)",224471.9,38.99,99049
+patrimonio,mid40,2015,"misurato (successioni, Acciari et al.)",233950.8,40.86,92005.2
+patrimonio,mid40,2016,"misurato (successioni, Acciari et al.)",232382.5,41.38,78054.3
+patrimonio,mid40,2017,stimato/esteso,229780.7,41.24,77139.1
+patrimonio,mid40,2018,stimato/esteso,224628,41.24,78903.9
+patrimonio,mid40,2019,stimato/esteso,223826.5,41.27,78632.6
+patrimonio,mid40,2020,stimato/esteso,226238.1,41.27,79592.2
+patrimonio,mid40,2021,stimato/esteso,231997.8,41.35,81522.2
+patrimonio,mid40,2022,stimato/esteso,230112.2,41.35,80634.2
+patrimonio,mid40,2023,stimato/esteso,223976.4,41.35,75222.8
+patrimonio,mid40,2024,stimato/esteso,224676.4,41.35,79476.4
+patrimonio,top001,1980,stimato/esteso,15856658.4,1.8,7581783.3
+patrimonio,top001,1981,stimato/esteso,17570080.1,1.79,8403049.8
+patrimonio,top001,1982,stimato/esteso,18259532.2,1.79,8732220.9
+patrimonio,top001,1983,stimato/esteso,18166772.8,1.79,8687954.8
+patrimonio,top001,1984,stimato/esteso,18139403.4,1.8,8673077.6
+patrimonio,top001,1985,stimato/esteso,18195926.8,1.8,8691081.2
+patrimonio,top001,1986,stimato/esteso,19043567.1,1.81,9088450.5
+patrimonio,top001,1987,stimato/esteso,19632260.7,1.81,9366842.3
+patrimonio,top001,1988,stimato/esteso,20128932.2,1.81,9601275.2
+patrimonio,top001,1989,stimato/esteso,22353480.1,1.81,10658993.2
+patrimonio,top001,1990,stimato/esteso,24947292.1,1.81,11895385.7
+patrimonio,top001,1991,stimato/esteso,27017951.5,1.81,12882403.9
+patrimonio,top001,1992,stimato/esteso,29481027.6,1.81,14056993
+patrimonio,top001,1993,stimato/esteso,31188195.7,1.81,14864757.4
+patrimonio,top001,1994,stimato/esteso,30464242.1,1.82,14508723.9
+patrimonio,top001,1995,"misurato (successioni, Acciari et al.)",29431987.2,1.82,14015850.5
+patrimonio,top001,1996,"misurato (successioni, Acciari et al.)",29732998.3,1.81,15269130.2
+patrimonio,top001,1997,"misurato (successioni, Acciari et al.)",32496009,1.88,17210008.5
+patrimonio,top001,1998,"misurato (successioni, Acciari et al.)",37473720.9,2.06,19410379.9
+patrimonio,top001,1999,"misurato (successioni, Acciari et al.)",44719644,2.37,22805167.8
+patrimonio,top001,2000,"misurato (successioni, Acciari et al.)",60996220.8,3.13,26610637.9
+patrimonio,top001,2001,"misurato (successioni, Acciari et al.)",62089996,3.13,27193145.3
+patrimonio,top001,2002,"misurato (successioni, Acciari et al.)",54801794.9,2.73,27505332.5
+patrimonio,top001,2003,"misurato (successioni, Acciari et al.)",44126313.4,2.15,27307354.9
+patrimonio,top001,2004,"misurato (successioni, Acciari et al.)",41989738.9,1.98,25289822.6
+patrimonio,top001,2005,"misurato (successioni, Acciari et al.)",58392637.8,2.54,30289338.9
+patrimonio,top001,2006,"misurato (successioni, Acciari et al.)",78265025.6,3.14,36409401
+patrimonio,top001,2007,"misurato (successioni, Acciari et al.)",67856734.6,2.66,30098072.9
+patrimonio,top001,2008,"misurato (successioni, Acciari et al.)",63388479,2.52,23789128.6
+patrimonio,top001,2009,"misurato (successioni, Acciari et al.)",51069923.5,2.05,33208000
+patrimonio,top001,2010,"misurato (successioni, Acciari et al.)",70812895.7,2.87,42073638.2
+patrimonio,top001,2011,"misurato (successioni, Acciari et al.)",66189441.9,2.73,35618086.3
+patrimonio,top001,2012,"misurato (successioni, Acciari et al.)",106118999.7,4.42,30147229.3
+patrimonio,top001,2013,"misurato (successioni, Acciari et al.)",127010786.7,5.3,44378776
+patrimonio,top001,2014,"misurato (successioni, Acciari et al.)",199045253.4,8.33,66747876
+patrimonio,top001,2015,"misurato (successioni, Acciari et al.)",126146249.7,5.31,40282344
+patrimonio,top001,2016,"misurato (successioni, Acciari et al.)",112799488.1,4.83,24731399.8
+patrimonio,top001,2017,stimato/esteso,113725254.9,4.9,24772136.4
+patrimonio,top001,2018,stimato/esteso,112108455.6,4.9,24421419.1
+patrimonio,top001,2019,stimato/esteso,111265210.1,4.88,24273614.9
+patrimonio,top001,2020,stimato/esteso,112613951.3,4.88,24568576.4
+patrimonio,top001,2021,stimato/esteso,114195839.1,4.84,25003651.8
+patrimonio,top001,2022,stimato/esteso,112995917.8,4.84,24737467.5
+patrimonio,top001,2023,stimato/esteso,109087380.2,4.84,23883798.8
+patrimonio,top001,2024,stimato/esteso,111356090.7,4.84,24379834.9
+patrimonio,top01,1980,stimato/esteso,4820729.9,5.46,2016524.4
+patrimonio,top01,1981,stimato/esteso,5342791.6,5.46,2246376
+patrimonio,top01,1982,stimato/esteso,5552119.2,5.46,2339006.5
+patrimonio,top01,1983,stimato/esteso,5523968,5.46,2327663
+patrimonio,top01,1984,stimato/esteso,5514619.9,5.46,2323641.5
+patrimonio,top01,1985,stimato/esteso,5526621.6,5.47,2326083
+patrimonio,top01,1986,stimato/esteso,5779760.3,5.48,2434856
+patrimonio,top01,1987,stimato/esteso,5956955.6,5.49,2507801
+patrimonio,top01,1988,stimato/esteso,6106197.3,5.49,2570895.5
+patrimonio,top01,1989,stimato/esteso,6779082.5,5.49,2856407
+patrimonio,top01,1990,stimato/esteso,7565449.4,5.49,3204327.3
+patrimonio,top01,1991,stimato/esteso,8193210.2,5.49,3436192.3
+patrimonio,top01,1992,stimato/esteso,8940238.9,5.49,3748605.3
+patrimonio,top01,1993,stimato/esteso,9454344.6,5.5,3962584
+patrimonio,top01,1994,stimato/esteso,9228540.8,5.51,3867536.3
+patrimonio,top01,1995,"misurato (successioni, Acciari et al.)",8915112.8,5.51,3741975.8
+patrimonio,top01,1996,"misurato (successioni, Acciari et al.)",9077354.5,5.52,3758124
+patrimonio,top01,1997,"misurato (successioni, Acciari et al.)",9708616.9,5.61,3910629.8
+patrimonio,top01,1998,"misurato (successioni, Acciari et al.)",10590312.4,5.81,4068180.3
+patrimonio,top01,1999,"misurato (successioni, Acciari et al.)",12140738.7,6.42,4348764.5
+patrimonio,top01,2000,"misurato (successioni, Acciari et al.)",14635541.8,7.5,4612122.5
+patrimonio,top01,2001,"misurato (successioni, Acciari et al.)",15425812.2,7.78,5003129.5
+patrimonio,top01,2002,"misurato (successioni, Acciari et al.)",15335684.1,7.64,5369563.5
+patrimonio,top01,2003,"misurato (successioni, Acciari et al.)",15124519.5,7.37,6023930
+patrimonio,top01,2004,"misurato (successioni, Acciari et al.)",16022898.6,7.54,6823183.5
+patrimonio,top01,2005,"misurato (successioni, Acciari et al.)",17814116.6,7.75,6874215
+patrimonio,top01,2006,"misurato (successioni, Acciari et al.)",20041836.8,8.03,6944577
+patrimonio,top01,2007,"misurato (successioni, Acciari et al.)",18972701.5,7.43,7574896
+patrimonio,top01,2008,"misurato (successioni, Acciari et al.)",18053779.7,7.17,8221089.3
+patrimonio,top01,2009,"misurato (successioni, Acciari et al.)",17111424.3,6.88,7165085
+patrimonio,top01,2010,"misurato (successioni, Acciari et al.)",19509036.2,7.9,6466036
+patrimonio,top01,2011,"misurato (successioni, Acciari et al.)",19077871.5,7.86,6980266
+patrimonio,top01,2012,"misurato (successioni, Acciari et al.)",22978095.1,9.57,7477711
+patrimonio,top01,2013,"misurato (successioni, Acciari et al.)",24099246.4,10.05,5342333
+patrimonio,top01,2014,"misurato (successioni, Acciari et al.)",30614575,12.81,3702229.3
+patrimonio,top01,2015,"misurato (successioni, Acciari et al.)",22980249,9.67,4916652
+patrimonio,top01,2016,"misurato (successioni, Acciari et al.)",21441196.9,9.18,6264096.5
+patrimonio,top01,2017,stimato/esteso,21534671.1,9.27,6245508
+patrimonio,top01,2018,stimato/esteso,21229262.1,9.27,6415966.4
+patrimonio,top01,2019,stimato/esteso,21087841,9.25,6381110.6
+patrimonio,top01,2020,stimato/esteso,21343831.2,9.25,6458730.1
+patrimonio,top01,2021,stimato/esteso,21689392.1,9.2,6582968
+patrimonio,top01,2022,stimato/esteso,21459732.1,9.2,6512511.4
+patrimonio,top01,2023,stimato/esteso,20718456.3,9.2,6048449
+patrimonio,top01,2024,stimato/esteso,21148996,9.2,6418507.3
+patrimonio,top1,1980,stimato/esteso,1435384.7,16.25,637708
+patrimonio,top1,1981,stimato/esteso,1591037.1,16.25,706962.8
+patrimonio,top1,1982,stimato/esteso,1653314.6,16.25,734606.5
+patrimonio,top1,1983,stimato/esteso,1644941.5,16.25,730890.9
+patrimonio,top1,1984,stimato/esteso,1641972.7,16.25,729480.6
+patrimonio,top1,1985,stimato/esteso,1644602.6,16.28,730189.6
+patrimonio,top1,1986,stimato/esteso,1719135.2,16.31,762899.7
+patrimonio,top1,1987,stimato/esteso,1771566.2,16.32,786036.5
+patrimonio,top1,1988,stimato/esteso,1815677.1,16.32,805479
+patrimonio,top1,1989,stimato/esteso,2015396,16.33,893907.6
+patrimonio,top1,1990,stimato/esteso,2249132.8,16.33,969125.4
+patrimonio,top1,1991,stimato/esteso,2435725.6,16.33,1080300.2
+patrimonio,top1,1992,stimato/esteso,2657825.3,16.33,1178815.3
+patrimonio,top1,1993,stimato/esteso,2809985.2,16.34,1245984
+patrimonio,top1,1994,stimato/esteso,2741670.2,16.37,1215131.6
+patrimonio,top1,1995,"misurato (successioni, Acciari et al.)",2648416.8,16.37,1173736.7
+patrimonio,top1,1996,"misurato (successioni, Acciari et al.)",2720280.4,16.55,1200675.5
+patrimonio,top1,1997,"misurato (successioni, Acciari et al.)",2905484.6,16.8,1223646.5
+patrimonio,top1,1998,"misurato (successioni, Acciari et al.)",3124839.2,17.15,1294884.5
+patrimonio,top1,1999,"misurato (successioni, Acciari et al.)",3347233.6,17.71,1324667.6
+patrimonio,top1,2000,"misurato (successioni, Acciari et al.)",3648441.3,18.7,1343160.9
+patrimonio,top1,2001,"misurato (successioni, Acciari et al.)",4016109.3,20.26,1694321.3
+patrimonio,top1,2002,"misurato (successioni, Acciari et al.)",4308817.5,21.47,2033778.6
+patrimonio,top1,2003,"misurato (successioni, Acciari et al.)",4290591.2,20.9,1965100.7
+patrimonio,top1,2004,"misurato (successioni, Acciari et al.)",4417223.2,20.78,1915328.8
+patrimonio,top1,2005,"misurato (successioni, Acciari et al.)",4892625.2,21.29,2070995.3
+patrimonio,top1,2006,"misurato (successioni, Acciari et al.)",5448937.4,21.84,2238281.1
+patrimonio,top1,2007,"misurato (successioni, Acciari et al.)",5385287.6,21.1,2137285.5
+patrimonio,top1,2008,"misurato (successioni, Acciari et al.)",5190069.4,20.61,2034246.3
+patrimonio,top1,2009,"misurato (successioni, Acciari et al.)",5155628.1,20.74,2050569.8
+patrimonio,top1,2010,"misurato (successioni, Acciari et al.)",5447316,22.06,2053151.3
+patrimonio,top1,2011,"misurato (successioni, Acciari et al.)",5357068.6,22.08,2119157
+patrimonio,top1,2012,"misurato (successioni, Acciari et al.)",5657749.3,23.55,2172926.3
+patrimonio,top1,2013,"misurato (successioni, Acciari et al.)",5619725.1,23.44,2153104.5
+patrimonio,top1,2014,"misurato (successioni, Acciari et al.)",6093165.3,25.5,2073421.3
+patrimonio,top1,2015,"misurato (successioni, Acciari et al.)",5348316.8,22.49,2068583.9
+patrimonio,top1,2016,"misurato (successioni, Acciari et al.)",5139436.5,22,2058339.6
+patrimonio,top1,2017,stimato/esteso,5142363.8,22.14,2051404.7
+patrimonio,top1,2018,stimato/esteso,5069611.1,22.14,2022455.7
+patrimonio,top1,2019,stimato/esteso,5040190.3,22.11,2012529
+patrimonio,top1,2020,stimato/esteso,5101461.4,22.11,2037030.5
+patrimonio,top1,2021,stimato/esteso,5194885.1,22.03,2078856
+patrimonio,top1,2022,stimato/esteso,5139465.2,22.03,2056505.6
+patrimonio,top1,2023,stimato/esteso,4962174,22.03,1985664.4
+patrimonio,top1,2024,stimato/esteso,5065209,22.03,2026860.9
+patrimonio,top10,1980,stimato/esteso,393560,44.57,162041.2
+patrimonio,top10,1981,stimato/esteso,436332.2,44.56,179710.7
+patrimonio,top10,1982,stimato/esteso,453384.6,44.56,186717.4
+patrimonio,top10,1983,stimato/esteso,451092.9,44.56,185776.4
+patrimonio,top10,1984,stimato/esteso,450194.3,44.57,185353.8
+patrimonio,top10,1985,stimato/esteso,450494.9,44.61,185217.9
+patrimonio,top10,1986,stimato/esteso,470568.4,44.64,193260.2
+patrimonio,top10,1987,stimato/esteso,484804.2,44.65,199035.8
+patrimonio,top10,1988,stimato/esteso,496761.3,44.66,203874.9
+patrimonio,top10,1989,stimato/esteso,551252.7,44.67,226146.4
+patrimonio,top10,1990,stimato/esteso,615165.1,44.67,252354
+patrimonio,top10,1991,stimato/esteso,666186.4,44.67,273275.4
+patrimonio,top10,1992,stimato/esteso,726939.8,44.67,298201.7
+patrimonio,top10,1993,stimato/esteso,768279.5,44.69,314990.8
+patrimonio,top10,1994,stimato/esteso,749117.8,44.72,306840.7
+patrimonio,top10,1995,"misurato (successioni, Acciari et al.)",723582.8,44.72,296348.2
+patrimonio,top10,1996,"misurato (successioni, Acciari et al.)",747346.7,45.47,315455.3
+patrimonio,top10,1997,"misurato (successioni, Acciari et al.)",799983.5,46.26,350546.7
+patrimonio,top10,1998,"misurato (successioni, Acciari et al.)",858468.8,47.11,386493.9
+patrimonio,top10,1999,"misurato (successioni, Acciari et al.)",888993.7,47.03,373251.6
+patrimonio,top10,2000,"misurato (successioni, Acciari et al.)",922001.3,47.25,354534.8
+patrimonio,top10,2001,"misurato (successioni, Acciari et al.)",1046353.1,52.79,375894.7
+patrimonio,top10,2002,"misurato (successioni, Acciari et al.)",1172142.5,58.4,391923.7
+patrimonio,top10,2003,"misurato (successioni, Acciari et al.)",1209339.9,58.91,381360.8
+patrimonio,top10,2004,"misurato (successioni, Acciari et al.)",1270385.1,59.77,370656.8
+patrimonio,top10,2005,"misurato (successioni, Acciari et al.)",1321225.5,57.49,442970.4
+patrimonio,top10,2006,"misurato (successioni, Acciari et al.)",1383641.4,55.46,525858.8
+patrimonio,top10,2007,"misurato (successioni, Acciari et al.)",1403486.4,54.98,543118.6
+patrimonio,top10,2008,"misurato (successioni, Acciari et al.)",1375157.2,54.61,517823.6
+patrimonio,top10,2009,"misurato (successioni, Acciari et al.)",1383461.1,55.64,554005.1
+patrimonio,top10,2010,"misurato (successioni, Acciari et al.)",1417503.7,57.4,545049.1
+patrimonio,top10,2011,"misurato (successioni, Acciari et al.)",1409097.7,58.07,538642.8
+patrimonio,top10,2012,"misurato (successioni, Acciari et al.)",1428923.6,59.48,508381.7
+patrimonio,top10,2013,"misurato (successioni, Acciari et al.)",1400254,58.42,520161.7
+patrimonio,top10,2014,"misurato (successioni, Acciari et al.)",1398486.7,58.54,498323.6
+patrimonio,top10,2015,"misurato (successioni, Acciari et al.)",1345244.2,56.58,508978.8
+patrimonio,top10,2016,"misurato (successioni, Acciari et al.)",1310230.1,56.08,518063.1
+patrimonio,top10,2017,stimato/esteso,1306050.6,56.24,508902
+patrimonio,top10,2018,stimato/esteso,1287617.1,56.24,511293.5
+patrimonio,top10,2019,stimato/esteso,1281231.1,56.2,509260
+patrimonio,top10,2020,stimato/esteso,1296828.3,56.2,514742.7
+patrimonio,top10,2021,stimato/esteso,1323325.2,56.11,527313.5
+patrimonio,top10,2022,stimato/esteso,1309101.8,56.12,523048.6
+patrimonio,top10,2023,stimato/esteso,1264004.3,56.11,499515.8
+patrimonio,top10,2024,stimato/esteso,1290229.4,56.12,504683.6
+patrimonio,tutti,1980,stimato/esteso,88308.1,100,-190780.9
+patrimonio,tutti,1981,stimato/esteso,97926.1,100,-211514.4
+patrimonio,tutti,1982,stimato/esteso,101747.3,100,-219780.9
+patrimonio,tutti,1983,stimato/esteso,101234,100,-218669.9
+patrimonio,tutti,1984,stimato/esteso,101013.9,100,-218234.7
+patrimonio,tutti,1985,stimato/esteso,100989.9,100,-218379
+patrimonio,tutti,1986,stimato/esteso,105415.5,100,-228104.2
+patrimonio,tutti,1987,stimato/esteso,108579.5,100,-235002.2
+patrimonio,tutti,1988,stimato/esteso,111232.8,100,-240795.2
+patrimonio,tutti,1989,stimato/esteso,123401.8,100,-267204.3
+patrimonio,tutti,1990,stimato/esteso,137704.8,100,-298183.4
+patrimonio,tutti,1991,stimato/esteso,149122.9,100,-322914.1
+patrimonio,tutti,1992,stimato/esteso,162723.9,100,-352362.7
+patrimonio,tutti,1993,stimato/esteso,171917.9,100,-372391.4
+patrimonio,tutti,1994,stimato/esteso,167526.1,100,-363083.6
+patrimonio,tutti,1995,"misurato (successioni, Acciari et al.)",161803.9,100,-350704.7
+patrimonio,tutti,1996,"misurato (successioni, Acciari et al.)",164368.1,100,-372150.4
+patrimonio,tutti,1997,"misurato (successioni, Acciari et al.)",172939.1,100,-408140.6
+patrimonio,tutti,1998,"misurato (successioni, Acciari et al.)",182220.9,100,-447283.8
+patrimonio,tutti,1999,"misurato (successioni, Acciari et al.)",189041.2,100,-448193.9
+patrimonio,tutti,2000,"misurato (successioni, Acciari et al.)",195149.9,100,-444613.8
+patrimonio,tutti,2001,"misurato (successioni, Acciari et al.)",198203,100,-528153.9
+patrimonio,tutti,2002,"misurato (successioni, Acciari et al.)",200715.3,100,-615911.7
+patrimonio,tutti,2003,"misurato (successioni, Acciari et al.)",205300.1,100,-635855.7
+patrimonio,tutti,2004,"misurato (successioni, Acciari et al.)",212534.4,100,-661166.7
+patrimonio,tutti,2005,"misurato (successioni, Acciari et al.)",229835,100,-657412.9
+patrimonio,tutti,2006,"misurato (successioni, Acciari et al.)",249464.8,100,-650722.4
+patrimonio,tutti,2007,"misurato (successioni, Acciari et al.)",255252.7,100,-751799.1
+patrimonio,tutti,2008,"misurato (successioni, Acciari et al.)",251822.1,100,-829230.1
+patrimonio,tutti,2009,"misurato (successioni, Acciari et al.)",248641.6,100,-869388.2
+patrimonio,tutti,2010,"misurato (successioni, Acciari et al.)",246965.5,100,-903924.4
+patrimonio,tutti,2011,"misurato (successioni, Acciari et al.)",242668.7,100,-982903.5
+patrimonio,tutti,2012,"misurato (successioni, Acciari et al.)",240223.4,100,-1053031
+patrimonio,tutti,2013,"misurato (successioni, Acciari et al.)",239707.8,100,-1035254.5
+patrimonio,tutti,2014,"misurato (successioni, Acciari et al.)",238907.4,100,-986216.8
+patrimonio,tutti,2015,"misurato (successioni, Acciari et al.)",237756.2,100,-1004888.4
+patrimonio,tutti,2016,"misurato (successioni, Acciari et al.)",233638,100,-980207.6
+patrimonio,tutti,2017,stimato/esteso,232229.2,100,-975341.5
+patrimonio,tutti,2018,stimato/esteso,228957.4,100,-961591.6
+patrimonio,tutti,2019,stimato/esteso,227967.7,100,-957215.2
+patrimonio,tutti,2020,stimato/esteso,230745.8,100,-968875.7
+patrimonio,tutti,2021,stimato/esteso,235831.7,100,-989644.6
+patrimonio,tutti,2022,stimato/esteso,233282.6,100,-978970.8
+patrimonio,tutti,2023,stimato/esteso,225254.5,100,-945267.5
+patrimonio,tutti,2024,stimato/esteso,229925.2,100,-964872.3
+reddito_disponibile,bottom50,1980,stimato (redistribuzione WID),17728.2,29.53,0
+reddito_disponibile,bottom50,1981,stimato (redistribuzione WID),17595.9,29.88,0
+reddito_disponibile,bottom50,1982,stimato (redistribuzione WID),17336.9,29.7,0
+reddito_disponibile,bottom50,1983,stimato (redistribuzione WID),17612,30.06,0
+reddito_disponibile,bottom50,1984,stimato (redistribuzione WID),17852.4,29.76,0
+reddito_disponibile,bottom50,1985,stimato (redistribuzione WID),17992.4,29.5,0
+reddito_disponibile,bottom50,1986,stimato (redistribuzione WID),17736.8,28.47,0
+reddito_disponibile,bottom50,1987,stimato (redistribuzione WID),18143.8,28.45,0
+reddito_disponibile,bottom50,1988,stimato (redistribuzione WID),18643.3,28.29,0
+reddito_disponibile,bottom50,1989,stimato (redistribuzione WID),19043.5,28.26,0
+reddito_disponibile,bottom50,1990,stimato (redistribuzione WID),19015.1,28.07,0
+reddito_disponibile,bottom50,1991,stimato (redistribuzione WID),19139.2,28.2,0
+reddito_disponibile,bottom50,1992,stimato (redistribuzione WID),19030.8,28.26,0
+reddito_disponibile,bottom50,1993,stimato (redistribuzione WID),18489.1,27.97,0
+reddito_disponibile,bottom50,1994,stimato (redistribuzione WID),18405.3,27.56,0
+reddito_disponibile,bottom50,1995,stimato (redistribuzione WID),18755.3,27.33,0
+reddito_disponibile,bottom50,1996,stimato (redistribuzione WID),19063.4,27.29,0
+reddito_disponibile,bottom50,1997,stimato (redistribuzione WID),19617,27.52,0
+reddito_disponibile,bottom50,1998,stimato (redistribuzione WID),19121,26.51,0
+reddito_disponibile,bottom50,1999,stimato (redistribuzione WID),19711.9,26.81,0
+reddito_disponibile,bottom50,2000,stimato (redistribuzione WID),20024,26.4,0
+reddito_disponibile,bottom50,2001,stimato (redistribuzione WID),20594.5,26.67,0
+reddito_disponibile,bottom50,2002,stimato (redistribuzione WID),20800.7,27.11,0
+reddito_disponibile,bottom50,2003,stimato (redistribuzione WID),20631.9,27.13,0
+reddito_disponibile,bottom50,2004,stimato (redistribuzione WID),21183.2,27.67,0
+reddito_disponibile,bottom50,2005,stimato (redistribuzione WID),20635.1,26.91,0
+reddito_disponibile,bottom50,2006,stimato (redistribuzione WID),21126.7,27.15,0
+reddito_disponibile,bottom50,2007,stimato (redistribuzione WID),21458,27.44,0
+reddito_disponibile,bottom50,2008,stimato (redistribuzione WID),20905.6,27.71,0
+reddito_disponibile,bottom50,2009,stimato (redistribuzione WID),19910.2,28.02,0
+reddito_disponibile,bottom50,2010,stimato (redistribuzione WID),19514.7,27.41,0
+reddito_disponibile,bottom50,2011,stimato (redistribuzione WID),19437.7,27.33,0
+reddito_disponibile,bottom50,2012,stimato (redistribuzione WID),18708,27.45,0
+reddito_disponibile,bottom50,2013,stimato (redistribuzione WID),18335.9,27.51,0
+reddito_disponibile,bottom50,2014,stimato (redistribuzione WID),18219,27.34,0
+reddito_disponibile,bottom50,2015,stimato (redistribuzione WID),18280.9,27.28,0
+reddito_disponibile,bottom50,2016,stimato (redistribuzione WID),18539.9,27.03,0
+reddito_disponibile,bottom50,2017,stimato (redistribuzione WID),18731.1,26.77,0
+reddito_disponibile,bottom50,2018,stimato (redistribuzione WID),18735.9,26.55,0
+reddito_disponibile,bottom50,2019,stimato (redistribuzione WID),18911.2,26.77,0
+reddito_disponibile,bottom50,2020,stimato (redistribuzione WID),17447.7,27.46,0
+reddito_disponibile,bottom50,2021,stimato (redistribuzione WID),19462.9,27.84,0
+reddito_disponibile,bottom50,2022,stimato (redistribuzione WID),20395.2,27.8,0
+reddito_disponibile,bottom50,2023,stimato (redistribuzione WID),20285.9,27.64,0
+reddito_disponibile,bottom50,2024,stimato (redistribuzione WID),20490.9,27.54,0
+reddito_disponibile,mid40,1980,stimato (redistribuzione WID),36636.5,48.83,28521.9
+reddito_disponibile,mid40,1981,stimato (redistribuzione WID),36261.8,49.25,28166.7
+reddito_disponibile,mid40,1982,stimato (redistribuzione WID),36060.9,49.42,27989.7
+reddito_disponibile,mid40,1983,stimato (redistribuzione WID),36168.2,49.38,28076.5
+reddito_disponibile,mid40,1984,stimato (redistribuzione WID),37030.3,49.38,28747.2
+reddito_disponibile,mid40,1985,stimato (redistribuzione WID),37497.6,49.19,28915.5
+reddito_disponibile,mid40,1986,stimato (redistribuzione WID),38557.1,49.52,29217.3
+reddito_disponibile,mid40,1987,stimato (redistribuzione WID),39134.4,49.1,29552.7
+reddito_disponibile,mid40,1988,stimato (redistribuzione WID),39908.8,48.46,30265.4
+reddito_disponibile,mid40,1989,stimato (redistribuzione WID),40789.6,48.43,30760.5
+reddito_disponibile,mid40,1990,stimato (redistribuzione WID),41227.8,48.69,31101
+reddito_disponibile,mid40,1991,stimato (redistribuzione WID),41244.3,48.61,31572.3
+reddito_disponibile,mid40,1992,stimato (redistribuzione WID),41126.9,48.86,31224.3
+reddito_disponibile,mid40,1993,stimato (redistribuzione WID),40459.6,48.97,30287.9
+reddito_disponibile,mid40,1994,stimato (redistribuzione WID),40606.5,48.64,30307.4
+reddito_disponibile,mid40,1995,stimato (redistribuzione WID),41397.8,48.25,30896.2
+reddito_disponibile,mid40,1996,stimato (redistribuzione WID),42107.6,48.23,31442.8
+reddito_disponibile,mid40,1997,stimato (redistribuzione WID),42789.3,48.02,32088.5
+reddito_disponibile,mid40,1998,stimato (redistribuzione WID),42687.5,47.35,31228.1
+reddito_disponibile,mid40,1999,stimato (redistribuzione WID),43452.5,47.27,31953
+reddito_disponibile,mid40,2000,stimato (redistribuzione WID),44304,46.72,32472.9
+reddito_disponibile,mid40,2001,stimato (redistribuzione WID),44909.7,46.53,32779.5
+reddito_disponibile,mid40,2002,stimato (redistribuzione WID),44446.7,46.34,33175.6
+reddito_disponibile,mid40,2003,stimato (redistribuzione WID),44021.5,46.31,32491.9
+reddito_disponibile,mid40,2004,stimato (redistribuzione WID),43886.5,45.87,33382.3
+reddito_disponibile,mid40,2005,stimato (redistribuzione WID),44526.4,46.44,32590.9
+reddito_disponibile,mid40,2006,stimato (redistribuzione WID),45196.8,46.46,33362.6
+reddito_disponibile,mid40,2007,stimato (redistribuzione WID),45301.7,46.35,33986.4
+reddito_disponibile,mid40,2008,stimato (redistribuzione WID),43761.2,46.41,32545.1
+reddito_disponibile,mid40,2009,stimato (redistribuzione WID),41315.5,46.51,30859
+reddito_disponibile,mid40,2010,stimato (redistribuzione WID),41258,46.36,30487
+reddito_disponibile,mid40,2011,stimato (redistribuzione WID),40904.2,46.01,30120.1
+reddito_disponibile,mid40,2012,stimato (redistribuzione WID),39691.3,46.6,29229
+reddito_disponibile,mid40,2013,stimato (redistribuzione WID),39055,46.88,29180.6
+reddito_disponibile,mid40,2014,stimato (redistribuzione WID),39025.5,46.85,29014.5
+reddito_disponibile,mid40,2015,stimato (redistribuzione WID),39314.2,46.93,29206.4
+reddito_disponibile,mid40,2016,stimato (redistribuzione WID),39454.1,46.03,28996.4
+reddito_disponibile,mid40,2017,stimato (redistribuzione WID),39926.2,45.64,29450.4
+reddito_disponibile,mid40,2018,stimato (redistribuzione WID),40265.3,45.65,29623.6
+reddito_disponibile,mid40,2019,stimato (redistribuzione WID),40382.4,45.72,29829.4
+reddito_disponibile,mid40,2020,stimato (redistribuzione WID),36229.6,45.61,27071.5
+reddito_disponibile,mid40,2021,stimato (redistribuzione WID),39590.8,45.31,30203.5
+reddito_disponibile,mid40,2022,stimato (redistribuzione WID),41430,45.18,32188.8
+reddito_disponibile,mid40,2023,stimato (redistribuzione WID),41585.1,45.32,31958.1
+reddito_disponibile,mid40,2024,stimato (redistribuzione WID),42090.5,45.26,32291.7
+reddito_disponibile,top001,1980,stimato (redistribuzione WID),638092.5,0.21,385364.5
+reddito_disponibile,top001,1981,stimato (redistribuzione WID),528455.3,0.18,327921.4
+reddito_disponibile,top001,1982,stimato (redistribuzione WID),492491.5,0.17,310899.2
+reddito_disponibile,top001,1983,stimato (redistribuzione WID),438070.8,0.15,287718.9
+reddito_disponibile,top001,1984,stimato (redistribuzione WID),542148.8,0.18,337075.4
+reddito_disponibile,top001,1985,stimato (redistribuzione WID),617675,0.2,379912.7
+reddito_disponibile,top001,1986,stimato (redistribuzione WID),843017,0.27,485538.3
+reddito_disponibile,top001,1987,stimato (redistribuzione WID),808288.5,0.25,480471.6
+reddito_disponibile,top001,1988,stimato (redistribuzione WID),871843.1,0.26,523566.6
+reddito_disponibile,top001,1989,stimato (redistribuzione WID),937151.8,0.28,555011
+reddito_disponibile,top001,1990,stimato (redistribuzione WID),918548.6,0.27,545000.7
+reddito_disponibile,top001,1991,stimato (redistribuzione WID),903024.7,0.27,542652.8
+reddito_disponibile,top001,1992,stimato (redistribuzione WID),861940.4,0.26,518291.2
+reddito_disponibile,top001,1993,stimato (redistribuzione WID),920494.5,0.28,541031.4
+reddito_disponibile,top001,1994,stimato (redistribuzione WID),1054738.1,0.32,607546.1
+reddito_disponibile,top001,1995,stimato (redistribuzione WID),1328020.2,0.39,725095.9
+reddito_disponibile,top001,1996,stimato (redistribuzione WID),1447632.9,0.41,769975.9
+reddito_disponibile,top001,1997,stimato (redistribuzione WID),1470247.2,0.41,784476.4
+reddito_disponibile,top001,1998,stimato (redistribuzione WID),1802028.4,0.5,938490.3
+reddito_disponibile,top001,1999,stimato (redistribuzione WID),1616216.7,0.44,877220.5
+reddito_disponibile,top001,2000,stimato (redistribuzione WID),1983088.8,0.52,1036065
+reddito_disponibile,top001,2001,stimato (redistribuzione WID),2281891.8,0.59,1138986
+reddito_disponibile,top001,2002,stimato (redistribuzione WID),2015333.1,0.53,1045650.9
+reddito_disponibile,top001,2003,stimato (redistribuzione WID),2139549.1,0.56,1078842.2
+reddito_disponibile,top001,2004,stimato (redistribuzione WID),1946271.3,0.51,1017029.4
+reddito_disponibile,top001,2005,stimato (redistribuzione WID),2022967.8,0.53,1040503.2
+reddito_disponibile,top001,2006,stimato (redistribuzione WID),2051178,0.53,1053582.2
+reddito_disponibile,top001,2007,stimato (redistribuzione WID),1936237,0.5,1016242.4
+reddito_disponibile,top001,2008,stimato (redistribuzione WID),1703235.7,0.45,907466.8
+reddito_disponibile,top001,2009,stimato (redistribuzione WID),1345102.2,0.38,764473.7
+reddito_disponibile,top001,2010,stimato (redistribuzione WID),1694394.9,0.48,902246.8
+reddito_disponibile,top001,2011,stimato (redistribuzione WID),1678458,0.47,906431.3
+reddito_disponibile,top001,2012,stimato (redistribuzione WID),1523466,0.45,817905.4
+reddito_disponibile,top001,2013,stimato (redistribuzione WID),1406519.7,0.42,768543.7
+reddito_disponibile,top001,2014,stimato (redistribuzione WID),1548725.8,0.46,821067
+reddito_disponibile,top001,2015,stimato (redistribuzione WID),1391181,0.42,760936.5
+reddito_disponibile,top001,2016,stimato (redistribuzione WID),1950175.6,0.57,975429.6
+reddito_disponibile,top001,2017,stimato (redistribuzione WID),2043135.2,0.58,1030049.2
+reddito_disponibile,top001,2018,stimato (redistribuzione WID),2041628.1,0.58,1037993.7
+reddito_disponibile,top001,2019,stimato (redistribuzione WID),1970027.3,0.56,1007495.1
+reddito_disponibile,top001,2020,stimato (redistribuzione WID),1714738.8,0.54,877066.4
+reddito_disponibile,top001,2021,stimato (redistribuzione WID),2029988.5,0.58,1037955.4
+reddito_disponibile,top001,2022,stimato (redistribuzione WID),2275092.4,0.62,1162992.5
+reddito_disponibile,top001,2023,stimato (redistribuzione WID),2178530,0.59,1120631.1
+reddito_disponibile,top001,2024,stimato (redistribuzione WID),2231223.5,0.6,1147637.1
+reddito_disponibile,top01,1980,stimato (redistribuzione WID),278316.9,0.93,170615.9
+reddito_disponibile,top01,1981,stimato (redistribuzione WID),239050.1,0.81,150732.6
+reddito_disponibile,top01,1982,stimato (redistribuzione WID),227670.5,0.78,145679.5
+reddito_disponibile,top01,1983,stimato (redistribuzione WID),213120.7,0.73,140655.5
+reddito_disponibile,top01,1984,stimato (redistribuzione WID),245452.2,0.82,154390.6
+reddito_disponibile,top01,1985,stimato (redistribuzione WID),274836.2,0.9,169914.5
+reddito_disponibile,top01,1986,stimato (redistribuzione WID),343224.8,1.1,198373.6
+reddito_disponibile,top01,1987,stimato (redistribuzione WID),342178.2,1.07,203768.1
+reddito_disponibile,top01,1988,stimato (redistribuzione WID),373124.2,1.13,223472.1
+reddito_disponibile,top01,1989,stimato (redistribuzione WID),393587,1.17,232111.7
+reddito_disponibile,top01,1990,stimato (redistribuzione WID),388205.4,1.15,230159.2
+reddito_disponibile,top01,1991,stimato (redistribuzione WID),387192.7,1.14,231641
+reddito_disponibile,top01,1992,stimato (redistribuzione WID),369379.2,1.1,221045.1
+reddito_disponibile,top01,1993,stimato (redistribuzione WID),382704.3,1.16,223610.2
+reddito_disponibile,top01,1994,stimato (redistribuzione WID),428130.2,1.28,245360.1
+reddito_disponibile,top01,1995,stimato (redistribuzione WID),504195.7,1.47,274433.9
+reddito_disponibile,top01,1996,stimato (redistribuzione WID),532883.6,1.53,283290.5
+reddito_disponibile,top01,1997,stimato (redistribuzione WID),542568.9,1.52,288777.3
+reddito_disponibile,top01,1998,stimato (redistribuzione WID),647837.7,1.8,336922.3
+reddito_disponibile,top01,1999,stimato (redistribuzione WID),609637.4,1.66,329207.9
+reddito_disponibile,top01,2000,stimato (redistribuzione WID),714897.7,1.88,371962.9
+reddito_disponibile,top01,2001,stimato (redistribuzione WID),780668.9,2.02,388932.8
+reddito_disponibile,top01,2002,stimato (redistribuzione WID),720763.2,1.88,372540.3
+reddito_disponibile,top01,2003,stimato (redistribuzione WID),741090.9,1.95,373747.8
+reddito_disponibile,top01,2004,stimato (redistribuzione WID),702196.5,1.83,366147.1
+reddito_disponibile,top01,2005,stimato (redistribuzione WID),717156,1.87,370146.9
+reddito_disponibile,top01,2006,stimato (redistribuzione WID),722718.7,1.86,370591.1
+reddito_disponibile,top01,2007,stimato (redistribuzione WID),701156.5,1.79,367251
+reddito_disponibile,top01,2008,stimato (redistribuzione WID),630148.6,1.67,336971.1
+reddito_disponibile,top01,2009,stimato (redistribuzione WID),533210.2,1.5,299612.6
+reddito_disponibile,top01,2010,stimato (redistribuzione WID),617573.9,1.73,325013.6
+reddito_disponibile,top01,2011,stimato (redistribuzione WID),624106.9,1.76,333791.6
+reddito_disponibile,top01,2012,stimato (redistribuzione WID),565721.5,1.66,303592.5
+reddito_disponibile,top01,2013,stimato (redistribuzione WID),525680,1.58,282609.1
+reddito_disponibile,top01,2014,stimato (redistribuzione WID),552259.1,1.66,285247.5
+reddito_disponibile,top01,2015,stimato (redistribuzione WID),521033.5,1.56,282176.4
+reddito_disponibile,top01,2016,stimato (redistribuzione WID),669680.1,1.95,338946.1
+reddito_disponibile,top01,2017,stimato (redistribuzione WID),709145.9,2.03,361169.4
+reddito_disponibile,top01,2018,stimato (redistribuzione WID),714039.5,2.02,366039
+reddito_disponibile,top01,2019,stimato (redistribuzione WID),693780.8,1.96,357848.7
+reddito_disponibile,top01,2020,stimato (redistribuzione WID),604060.5,1.9,311763
+reddito_disponibile,top01,2021,stimato (redistribuzione WID),714639.7,2.04,368471.1
+reddito_disponibile,top01,2022,stimato (redistribuzione WID),800546.5,2.18,412484.6
+reddito_disponibile,top01,2023,stimato (redistribuzione WID),771245.4,2.1,397847.8
+reddito_disponibile,top01,2024,stimato (redistribuzione WID),789783.3,2.12,407393.7
+reddito_disponibile,top1,1980,stimato (redistribuzione WID),126576.5,4.22,82539.5
+reddito_disponibile,top1,1981,stimato (redistribuzione WID),113287,3.85,76464.6
+reddito_disponibile,top1,1982,stimato (redistribuzione WID),109965.3,3.77,75271
+reddito_disponibile,top1,1983,stimato (redistribuzione WID),106768.7,3.64,74477.6
+reddito_disponibile,top1,1984,stimato (redistribuzione WID),115470.6,3.85,77494.8
+reddito_disponibile,top1,1985,stimato (redistribuzione WID),125504.8,4.12,81979
+reddito_disponibile,top1,1986,stimato (redistribuzione WID),143222.2,4.6,87995.3
+reddito_disponibile,top1,1987,stimato (redistribuzione WID),148117.4,4.65,92981.2
+reddito_disponibile,top1,1988,stimato (redistribuzione WID),162060.5,4.92,101382.1
+reddito_disponibile,top1,1989,stimato (redistribuzione WID),167480.8,4.97,103561.2
+reddito_disponibile,top1,1990,stimato (redistribuzione WID),166454.5,4.91,103071.6
+reddito_disponibile,top1,1991,stimato (redistribuzione WID),167546.8,4.94,104172.1
+reddito_disponibile,top1,1992,stimato (redistribuzione WID),160196.7,4.76,100550.8
+reddito_disponibile,top1,1993,stimato (redistribuzione WID),160653.7,4.86,98642.7
+reddito_disponibile,top1,1994,stimato (redistribuzione WID),175024.5,5.24,104507.1
+reddito_disponibile,top1,1995,stimato (redistribuzione WID),193726.2,5.65,110814.7
+reddito_disponibile,top1,1996,stimato (redistribuzione WID),199543.2,5.71,112437.1
+reddito_disponibile,top1,1997,stimato (redistribuzione WID),203289,5.7,114707.2
+reddito_disponibile,top1,1998,stimato (redistribuzione WID),235590,6.53,127931
+reddito_disponibile,top1,1999,stimato (redistribuzione WID),231263.8,6.29,129507.3
+reddito_disponibile,top1,2000,stimato (redistribuzione WID),259440.5,6.84,140015.4
+reddito_disponibile,top1,2001,stimato (redistribuzione WID),270069,7,140930
+reddito_disponibile,top1,2002,stimato (redistribuzione WID),259608.9,6.77,139397.8
+reddito_disponibile,top1,2003,stimato (redistribuzione WID),260488.9,6.85,137844.5
+reddito_disponibile,top1,2004,stimato (redistribuzione WID),255929.8,6.69,138881.9
+reddito_disponibile,top1,2005,stimato (redistribuzione WID),259681,6.77,140192
+reddito_disponibile,top1,2006,stimato (redistribuzione WID),260062.1,6.68,139933.5
+reddito_disponibile,top1,2007,stimato (redistribuzione WID),256626.4,6.56,139354.2
+reddito_disponibile,top1,2008,stimato (redistribuzione WID),236331.9,6.27,131342.9
+reddito_disponibile,top1,2009,stimato (redistribuzione WID),212770.6,5.99,122954
+reddito_disponibile,top1,2010,stimato (redistribuzione WID),230360.5,6.47,127177.9
+reddito_disponibile,top1,2011,stimato (redistribuzione WID),235423.5,6.62,130669.3
+reddito_disponibile,top1,2012,stimato (redistribuzione WID),213972.2,6.28,120183.9
+reddito_disponibile,top1,2013,stimato (redistribuzione WID),202797.8,6.09,115693
+reddito_disponibile,top1,2014,stimato (redistribuzione WID),207523.9,6.23,116780.4
+reddito_disponibile,top1,2015,stimato (redistribuzione WID),203799.9,6.08,117660.2
+reddito_disponibile,top1,2016,stimato (redistribuzione WID),237717.1,6.93,127121.1
+reddito_disponibile,top1,2017,stimato (redistribuzione WID),252777.7,7.22,134715.8
+reddito_disponibile,top1,2018,stimato (redistribuzione WID),256376.8,7.27,137210
+reddito_disponibile,top1,2019,stimato (redistribuzione WID),251009.7,7.11,135328.9
+reddito_disponibile,top1,2020,stimato (redistribuzione WID),218829.8,6.89,118337.8
+reddito_disponibile,top1,2021,stimato (redistribuzione WID),244368.6,6.99,128744.3
+reddito_disponibile,top1,2022,stimato (redistribuzione WID),264552.6,7.21,135310.8
+reddito_disponibile,top1,2023,stimato (redistribuzione WID),260082.4,7.09,136507
+reddito_disponibile,top1,2024,stimato (redistribuzione WID),266350.6,7.16,139722
+reddito_disponibile,top10,1980,stimato (redistribuzione WID),64937.2,21.64,48247.6
+reddito_disponibile,top10,1981,stimato (redistribuzione WID),61459,20.87,47221.6
+reddito_disponibile,top10,1982,stimato (redistribuzione WID),60952.5,20.88,47382.1
+reddito_disponibile,top10,1983,stimato (redistribuzione WID),60231.2,20.56,46879
+reddito_disponibile,top10,1984,stimato (redistribuzione WID),62596.2,20.87,48313.2
+reddito_disponibile,top10,1985,stimato (redistribuzione WID),64977.3,21.31,48764.7
+reddito_disponibile,top10,1986,stimato (redistribuzione WID),68563.4,22.01,49451.8
+reddito_disponibile,top10,1987,stimato (redistribuzione WID),71588.4,22.45,51093.8
+reddito_disponibile,top10,1988,stimato (redistribuzione WID),76598.6,23.25,53323.7
+reddito_disponibile,top10,1989,stimato (redistribuzione WID),78553.7,23.31,54668.1
+reddito_disponibile,top10,1990,stimato (redistribuzione WID),78703.7,23.24,55402.8
+reddito_disponibile,top10,1991,stimato (redistribuzione WID),78687.8,23.19,54636.6
+reddito_disponibile,top10,1992,stimato (redistribuzione WID),77016.3,22.88,54557.5
+reddito_disponibile,top10,1993,stimato (redistribuzione WID),76208.8,23.06,54075.6
+reddito_disponibile,top10,1994,stimato (redistribuzione WID),79482.1,23.8,54775.4
+reddito_disponibile,top10,1995,stimato (redistribuzione WID),83807.4,24.42,56457.9
+reddito_disponibile,top10,1996,stimato (redistribuzione WID),85495.5,24.48,57609.1
+reddito_disponibile,top10,1997,stimato (redistribuzione WID),87186.5,24.46,58756.1
+reddito_disponibile,top10,1998,stimato (redistribuzione WID),94252.2,26.14,59842.6
+reddito_disponibile,top10,1999,stimato (redistribuzione WID),95296.4,25.92,61290.8
+reddito_disponibile,top10,2000,stimato (redistribuzione WID),101938.6,26.88,63362.2
+reddito_disponibile,top10,2001,stimato (redistribuzione WID),103474.8,26.8,64024.1
+reddito_disponibile,top10,2002,stimato (redistribuzione WID),101904.6,26.56,63711.4
+reddito_disponibile,top10,2003,stimato (redistribuzione WID),100975.7,26.56,62956.4
+reddito_disponibile,top10,2004,stimato (redistribuzione WID),101258.8,26.46,63320.1
+reddito_disponibile,top10,2005,stimato (redistribuzione WID),102197.8,26.65,63965.4
+reddito_disponibile,top10,2006,stimato (redistribuzione WID),102665.5,26.39,64677.1
+reddito_disponibile,top10,2007,stimato (redistribuzione WID),102466.9,26.21,64946.9
+reddito_disponibile,top10,2008,stimato (redistribuzione WID),97607,25.88,63516.2
+reddito_disponibile,top10,2009,stimato (redistribuzione WID),90496.7,25.47,58982.7
+reddito_disponibile,top10,2010,stimato (redistribuzione WID),93355,26.23,59629.4
+reddito_disponibile,top10,2011,stimato (redistribuzione WID),94773.8,26.65,59515.6
+reddito_disponibile,top10,2012,stimato (redistribuzione WID),88412.2,25.95,57168.6
+reddito_disponibile,top10,2013,stimato (redistribuzione WID),85306.4,25.6,55676
+reddito_disponibile,top10,2014,stimato (redistribuzione WID),85980.9,25.81,55853.7
+reddito_disponibile,top10,2015,stimato (redistribuzione WID),86404.6,25.79,56324.2
+reddito_disponibile,top10,2016,stimato (redistribuzione WID),92373.7,26.94,57377.9
+reddito_disponibile,top10,2017,stimato (redistribuzione WID),96542.1,27.59,58501.9
+reddito_disponibile,top10,2018,stimato (redistribuzione WID),98098.9,27.8,59392.4
+reddito_disponibile,top10,2019,stimato (redistribuzione WID),97182.6,27.51,59463.9
+reddito_disponibile,top10,2020,stimato (redistribuzione WID),85576.4,26.93,53000.4
+reddito_disponibile,top10,2021,stimato (redistribuzione WID),93846.8,26.85,57040.3
+reddito_disponibile,top10,2022,stimato (redistribuzione WID),99140.2,27.03,58959.1
+reddito_disponibile,top10,2023,stimato (redistribuzione WID),99233.1,27.04,59593.7
+reddito_disponibile,top10,2024,stimato (redistribuzione WID),101208.6,27.2,60475.5
+reddito_disponibile,tutti,1980,stimato (redistribuzione WID),30012.4,100,0
+reddito_disponibile,tutti,1981,stimato (redistribuzione WID),29448.6,100,0
+reddito_disponibile,tutti,1982,stimato (redistribuzione WID),29188.1,100,0
+reddito_disponibile,tutti,1983,stimato (redistribuzione WID),29296.4,100,0
+reddito_disponibile,tutti,1984,stimato (redistribuzione WID),29998,100,0
+reddito_disponibile,tutti,1985,stimato (redistribuzione WID),30493,100,0
+reddito_disponibile,tutti,1986,stimato (redistribuzione WID),31147.6,100,0
+reddito_disponibile,tutti,1987,stimato (redistribuzione WID),31884.5,100,0
+reddito_disponibile,tutti,1988,stimato (redistribuzione WID),32945.1,100,0
+reddito_disponibile,tutti,1989,stimato (redistribuzione WID),33693,100,0
+reddito_disponibile,tutti,1990,stimato (redistribuzione WID),33869,100,0
+reddito_disponibile,tutti,1991,stimato (redistribuzione WID),33936.1,100,0
+reddito_disponibile,tutti,1992,stimato (redistribuzione WID),33667.8,100,0
+reddito_disponibile,tutti,1993,stimato (redistribuzione WID),33049.3,100,0
+reddito_disponibile,tutti,1994,stimato (redistribuzione WID),33393.5,100,0
+reddito_disponibile,tutti,1995,stimato (redistribuzione WID),34317.5,100,0
+reddito_disponibile,tutti,1996,stimato (redistribuzione WID),34924.3,100,0
+reddito_disponibile,tutti,1997,stimato (redistribuzione WID),35642.8,100,0
+reddito_disponibile,tutti,1998,stimato (redistribuzione WID),36060.7,100,0
+reddito_disponibile,tutti,1999,stimato (redistribuzione WID),36766.6,100,0
+reddito_disponibile,tutti,2000,stimato (redistribuzione WID),37927.5,100,0
+reddito_disponibile,tutti,2001,stimato (redistribuzione WID),38608.6,100,0
+reddito_disponibile,tutti,2002,stimato (redistribuzione WID),38369.5,100,0
+reddito_disponibile,tutti,2003,stimato (redistribuzione WID),38022.1,100,0
+reddito_disponibile,tutti,2004,stimato (redistribuzione WID),38272.1,100,0
+reddito_disponibile,tutti,2005,stimato (redistribuzione WID),38347.9,100,0
+reddito_disponibile,tutti,2006,stimato (redistribuzione WID),38908.6,100,0
+reddito_disponibile,tutti,2007,stimato (redistribuzione WID),39096.4,100,0
+reddito_disponibile,tutti,2008,stimato (redistribuzione WID),37718,100,0
+reddito_disponibile,tutti,2009,stimato (redistribuzione WID),35531,100,0
+reddito_disponibile,tutti,2010,stimato (redistribuzione WID),35596,100,0
+reddito_disponibile,tutti,2011,stimato (redistribuzione WID),35557.9,100,0
+reddito_disponibile,tutti,2012,stimato (redistribuzione WID),34071.7,100,0
+reddito_disponibile,tutti,2013,stimato (redistribuzione WID),33320.6,100,0
+reddito_disponibile,tutti,2014,stimato (redistribuzione WID),33317.8,100,0
+reddito_disponibile,tutti,2015,stimato (redistribuzione WID),33506.6,100,0
+reddito_disponibile,tutti,2016,stimato (redistribuzione WID),34289,100,0
+reddito_disponibile,tutti,2017,stimato (redistribuzione WID),34990.2,100,0
+reddito_disponibile,tutti,2018,stimato (redistribuzione WID),35283.9,100,0
+reddito_disponibile,tutti,2019,stimato (redistribuzione WID),35326.9,100,0
+reddito_disponibile,tutti,2020,stimato (redistribuzione WID),31773.3,100,0
+reddito_disponibile,tutti,2021,stimato (redistribuzione WID),34952.5,100,0
+reddito_disponibile,tutti,2022,stimato (redistribuzione WID),36683.6,100,0
+reddito_disponibile,tutti,2023,stimato (redistribuzione WID),36700.3,100,0
+reddito_disponibile,tutti,2024,stimato (redistribuzione WID),37202.5,100,0
+reddito_lordo,bottom50,1980,esteso all'indietro (indagine + Alvaredo-Pisano),13577.6,22.62,0
+reddito_lordo,bottom50,1981,esteso all'indietro (indagine + Alvaredo-Pisano),12138.4,20.61,0
+reddito_lordo,bottom50,1982,esteso all'indietro (indagine + Alvaredo-Pisano),12083.1,20.7,0
+reddito_lordo,bottom50,1983,esteso all'indietro (indagine + Alvaredo-Pisano),12179.3,20.79,0
+reddito_lordo,bottom50,1984,esteso all'indietro (indagine + Alvaredo-Pisano),12345.4,20.58,0
+reddito_lordo,bottom50,1985,esteso all'indietro (indagine + Alvaredo-Pisano),12424.1,20.37,0
+reddito_lordo,bottom50,1986,esteso all'indietro (indagine + Alvaredo-Pisano),12485.4,20.04,0
+reddito_lordo,bottom50,1987,esteso all'indietro (indagine + Alvaredo-Pisano),12242.8,19.2,0
+reddito_lordo,bottom50,1988,esteso all'indietro (indagine + Alvaredo-Pisano),12406.8,18.83,0
+reddito_lordo,bottom50,1989,esteso all'indietro (indagine + Alvaredo-Pisano),12769.7,18.95,0
+reddito_lordo,bottom50,1990,esteso all'indietro (indagine + Alvaredo-Pisano),12856.2,18.98,0
+reddito_lordo,bottom50,1991,esteso all'indietro (indagine + Alvaredo-Pisano),13002.2,19.16,0
+reddito_lordo,bottom50,1992,esteso all'indietro (indagine + Alvaredo-Pisano),12472.4,18.52,0
+reddito_lordo,bottom50,1993,esteso all'indietro (indagine + Alvaredo-Pisano),11733.8,17.75,0
+reddito_lordo,bottom50,1994,esteso all'indietro (indagine + Alvaredo-Pisano),11759.4,17.61,0
+reddito_lordo,bottom50,1995,esteso all'indietro (indagine + Alvaredo-Pisano),11977,17.45,0
+reddito_lordo,bottom50,1996,esteso all'indietro (indagine + Alvaredo-Pisano),12078.7,17.29,0
+reddito_lordo,bottom50,1997,esteso all'indietro (indagine + Alvaredo-Pisano),12314.5,17.27,0
+reddito_lordo,bottom50,1998,esteso all'indietro (indagine + Alvaredo-Pisano),12257.8,17,0
+reddito_lordo,bottom50,1999,esteso all'indietro (indagine + Alvaredo-Pisano),12625.7,17.17,0
+reddito_lordo,bottom50,2000,esteso all'indietro (indagine + Alvaredo-Pisano),12847.3,16.94,0
+reddito_lordo,bottom50,2001,esteso all'indietro (indagine + Alvaredo-Pisano),12973.8,16.8,0
+reddito_lordo,bottom50,2002,esteso all'indietro (indagine + Alvaredo-Pisano),13089.7,17.06,0
+reddito_lordo,bottom50,2003,esteso all'indietro (indagine + Alvaredo-Pisano),13034.6,17.14,0
+reddito_lordo,bottom50,2004,"misurato (DINA, Guzzardi et al.)",12996.6,16.98,0
+reddito_lordo,bottom50,2005,"misurato (DINA, Guzzardi et al.)",13432.6,17.51,0
+reddito_lordo,bottom50,2006,"misurato (DINA, Guzzardi et al.)",13551.4,17.41,0
+reddito_lordo,bottom50,2007,"misurato (DINA, Guzzardi et al.)",13574.6,17.36,0
+reddito_lordo,bottom50,2008,"misurato (DINA, Guzzardi et al.)",13533.5,17.94,0
+reddito_lordo,bottom50,2009,"misurato (DINA, Guzzardi et al.)",12713.4,17.89,0
+reddito_lordo,bottom50,2010,"misurato (DINA, Guzzardi et al.)",12489.3,17.54,0
+reddito_lordo,bottom50,2011,"misurato (DINA, Guzzardi et al.)",12286.3,17.28,0
+reddito_lordo,bottom50,2012,"misurato (DINA, Guzzardi et al.)",11678.3,17.14,0
+reddito_lordo,bottom50,2013,"misurato (DINA, Guzzardi et al.)",11179.4,16.78,0
+reddito_lordo,bottom50,2014,"misurato (DINA, Guzzardi et al.)",11187.6,16.79,0
+reddito_lordo,bottom50,2015,"misurato (DINA, Guzzardi et al.)",11359.8,16.95,0
+reddito_lordo,bottom50,2016,esteso con dati fiscali,11642.6,16.98,0
+reddito_lordo,bottom50,2017,esteso con dati fiscali,11846.4,16.93,0
+reddito_lordo,bottom50,2018,esteso con dati fiscali,11972.3,16.97,0
+reddito_lordo,bottom50,2019,esteso con dati fiscali,12006.2,16.99,0
+reddito_lordo,bottom50,2020,esteso con dati fiscali,10745.7,16.91,0
+reddito_lordo,bottom50,2021,esteso con dati fiscali,11780.5,16.85,0
+reddito_lordo,bottom50,2022,esteso con dati fiscali,12399.1,16.9,0
+reddito_lordo,bottom50,2023,esteso con dati fiscali,12583.4,17.14,0
+reddito_lordo,bottom50,2024,esteso con dati fiscali,12887.3,17.32,0
+reddito_lordo,bottom50,2025,esteso con dati fiscali,12965.8,17.32,0
+reddito_lordo,mid40,1980,esteso all'indietro (indagine + Alvaredo-Pisano),36973.1,49.28,26016.7
+reddito_lordo,mid40,1981,esteso all'indietro (indagine + Alvaredo-Pisano),38062.4,51.7,25450.5
+reddito_lordo,mid40,1982,esteso all'indietro (indagine + Alvaredo-Pisano),37803.5,51.81,25275.5
+reddito_lordo,mid40,1983,esteso all'indietro (indagine + Alvaredo-Pisano),37944.5,51.81,25414.9
+reddito_lordo,mid40,1984,esteso all'indietro (indagine + Alvaredo-Pisano),38678.9,51.58,25850
+reddito_lordo,mid40,1985,esteso all'indietro (indagine + Alvaredo-Pisano),39117.5,51.31,26073.3
+reddito_lordo,mid40,1986,esteso all'indietro (indagine + Alvaredo-Pisano),39364.4,50.55,26240.9
+reddito_lordo,mid40,1987,esteso all'indietro (indagine + Alvaredo-Pisano),40403.6,50.69,26137.9
+reddito_lordo,mid40,1988,esteso all'indietro (indagine + Alvaredo-Pisano),41159.4,49.97,26529.6
+reddito_lordo,mid40,1989,esteso all'indietro (indagine + Alvaredo-Pisano),41689.5,49.49,27028.2
+reddito_lordo,mid40,1990,esteso all'indietro (indagine + Alvaredo-Pisano),41827.8,49.4,27293.6
+reddito_lordo,mid40,1991,esteso all'indietro (indagine + Alvaredo-Pisano),41815.9,49.29,27477.6
+reddito_lordo,mid40,1992,esteso all'indietro (indagine + Alvaredo-Pisano),41736.7,49.59,27096.4
+reddito_lordo,mid40,1993,esteso all'indietro (indagine + Alvaredo-Pisano),41181.1,49.84,26404.6
+reddito_lordo,mid40,1994,esteso all'indietro (indagine + Alvaredo-Pisano),41335.4,49.51,26435.1
+reddito_lordo,mid40,1995,esteso all'indietro (indagine + Alvaredo-Pisano),41912.9,48.85,26844.6
+reddito_lordo,mid40,1996,esteso all'indietro (indagine + Alvaredo-Pisano),42429.6,48.6,27178.2
+reddito_lordo,mid40,1997,esteso all'indietro (indagine + Alvaredo-Pisano),43087.1,48.35,27853.8
+reddito_lordo,mid40,1998,esteso all'indietro (indagine + Alvaredo-Pisano),43334.8,48.07,27829.4
+reddito_lordo,mid40,1999,esteso all'indietro (indagine + Alvaredo-Pisano),44363.7,48.27,28491.5
+reddito_lordo,mid40,2000,esteso all'indietro (indagine + Alvaredo-Pisano),44949.7,47.41,28722.4
+reddito_lordo,mid40,2001,esteso all'indietro (indagine + Alvaredo-Pisano),45259.1,46.89,28922
+reddito_lordo,mid40,2002,esteso all'indietro (indagine + Alvaredo-Pisano),45385.7,47.31,29158.3
+reddito_lordo,mid40,2003,esteso all'indietro (indagine + Alvaredo-Pisano),45024.3,47.37,29022.2
+reddito_lordo,mid40,2004,"misurato (DINA, Guzzardi et al.)",45239.6,47.28,29040.6
+reddito_lordo,mid40,2005,"misurato (DINA, Guzzardi et al.)",45496.4,47.46,29486.5
+reddito_lordo,mid40,2006,"misurato (DINA, Guzzardi et al.)",46091.2,47.38,30121.6
+reddito_lordo,mid40,2007,"misurato (DINA, Guzzardi et al.)",46160.1,47.23,29722.3
+reddito_lordo,mid40,2008,"misurato (DINA, Guzzardi et al.)",45515.1,48.27,29916.8
+reddito_lordo,mid40,2009,"misurato (DINA, Guzzardi et al.)",42976.6,48.38,28061.8
+reddito_lordo,mid40,2010,"misurato (DINA, Guzzardi et al.)",42602.4,47.87,27781.9
+reddito_lordo,mid40,2011,"misurato (DINA, Guzzardi et al.)",42202.4,47.47,27667.8
+reddito_lordo,mid40,2012,"misurato (DINA, Guzzardi et al.)",39847.5,46.78,26013.1
+reddito_lordo,mid40,2013,"misurato (DINA, Guzzardi et al.)",39213.6,47.07,25681.6
+reddito_lordo,mid40,2014,"misurato (DINA, Guzzardi et al.)",39535.2,47.46,25724.7
+reddito_lordo,mid40,2015,"misurato (DINA, Guzzardi et al.)",40306.3,48.12,26268
+reddito_lordo,mid40,2016,esteso con dati fiscali,41235.7,48.1,26746.9
+reddito_lordo,mid40,2017,esteso con dati fiscali,41957.6,47.96,27215.3
+reddito_lordo,mid40,2018,esteso con dati fiscali,42403.3,48.07,27504.1
+reddito_lordo,mid40,2019,esteso con dati fiscali,42523.7,48.15,27582.1
+reddito_lordo,mid40,2020,esteso con dati fiscali,38059,47.91,24686.7
+reddito_lordo,mid40,2021,esteso con dati fiscali,41724,47.75,27063.1
+reddito_lordo,mid40,2022,esteso con dati fiscali,43915,47.89,28483.2
+reddito_lordo,mid40,2023,esteso con dati fiscali,44567.9,48.57,28905.6
+reddito_lordo,mid40,2024,esteso con dati fiscali,45644.4,49.08,29603.1
+reddito_lordo,mid40,2025,esteso con dati fiscali,45922.4,49.08,29783.4
+reddito_lordo,top001,1980,esteso all'indietro (indagine + Alvaredo-Pisano),1045952.7,0.35,615509.6
+reddito_lordo,top001,1981,esteso all'indietro (indagine + Alvaredo-Pisano),1097277.9,0.37,617750.4
+reddito_lordo,top001,1982,esteso all'indietro (indagine + Alvaredo-Pisano),1062761.7,0.36,599070.1
+reddito_lordo,top001,1983,esteso all'indietro (indagine + Alvaredo-Pisano),952729.1,0.33,557319.6
+reddito_lordo,top001,1984,esteso all'indietro (indagine + Alvaredo-Pisano),1042271.7,0.35,604635.4
+reddito_lordo,top001,1985,esteso all'indietro (indagine + Alvaredo-Pisano),1147427.8,0.38,659136.6
+reddito_lordo,top001,1986,esteso all'indietro (indagine + Alvaredo-Pisano),1465971.6,0.47,807779.9
+reddito_lordo,top001,1987,esteso all'indietro (indagine + Alvaredo-Pisano),1588439,0.5,866075.4
+reddito_lordo,top001,1988,esteso all'indietro (indagine + Alvaredo-Pisano),1709172,0.52,937115.3
+reddito_lordo,top001,1989,esteso all'indietro (indagine + Alvaredo-Pisano),1779484.4,0.53,976454.2
+reddito_lordo,top001,1990,esteso all'indietro (indagine + Alvaredo-Pisano),1707160.9,0.5,949854.1
+reddito_lordo,top001,1991,esteso all'indietro (indagine + Alvaredo-Pisano),1750029.6,0.52,969150.9
+reddito_lordo,top001,1992,esteso all'indietro (indagine + Alvaredo-Pisano),1742904.4,0.52,966289.7
+reddito_lordo,top001,1993,esteso all'indietro (indagine + Alvaredo-Pisano),1876110.4,0.57,1016347.1
+reddito_lordo,top001,1994,esteso all'indietro (indagine + Alvaredo-Pisano),2062730.2,0.62,998358.3
+reddito_lordo,top001,1995,esteso all'indietro (indagine + Alvaredo-Pisano),1716235.4,0.5,1232874.4
+reddito_lordo,top001,1996,esteso all'indietro (indagine + Alvaredo-Pisano),1750994.5,0.5,1268849
+reddito_lordo,top001,1997,esteso all'indietro (indagine + Alvaredo-Pisano),1739497.7,0.49,1278505
+reddito_lordo,top001,1998,esteso all'indietro (indagine + Alvaredo-Pisano),1950162.5,0.54,1399327.7
+reddito_lordo,top001,1999,esteso all'indietro (indagine + Alvaredo-Pisano),2502137.2,0.68,1202850.8
+reddito_lordo,top001,2000,esteso all'indietro (indagine + Alvaredo-Pisano),2011967.3,0.53,1472111.9
+reddito_lordo,top001,2001,esteso all'indietro (indagine + Alvaredo-Pisano),2538971.9,0.66,1755155.9
+reddito_lordo,top001,2002,esteso all'indietro (indagine + Alvaredo-Pisano),2156827.9,0.56,1548115.7
+reddito_lordo,top001,2003,esteso all'indietro (indagine + Alvaredo-Pisano),2162653.6,0.57,1543035
+reddito_lordo,top001,2004,"misurato (DINA, Guzzardi et al.)",1967143.3,0.51,1381204.6
+reddito_lordo,top001,2005,"misurato (DINA, Guzzardi et al.)",2159756.9,0.56,1622205.5
+reddito_lordo,top001,2006,"misurato (DINA, Guzzardi et al.)",2753920.9,0.71,2381903.9
+reddito_lordo,top001,2007,"misurato (DINA, Guzzardi et al.)",3821758.7,0.98,2526847.6
+reddito_lordo,top001,2008,"misurato (DINA, Guzzardi et al.)",2499707.7,0.66,2205111.1
+reddito_lordo,top001,2009,"misurato (DINA, Guzzardi et al.)",4156176.1,1.17,1103987.4
+reddito_lordo,top001,2010,"misurato (DINA, Guzzardi et al.)",2405617.8,0.68,1319900.2
+reddito_lordo,top001,2011,"misurato (DINA, Guzzardi et al.)",3126807.3,0.88,2625252
+reddito_lordo,top001,2012,"misurato (DINA, Guzzardi et al.)",7349922.1,2.16,3227069.1
+reddito_lordo,top001,2013,"misurato (DINA, Guzzardi et al.)",6553611.2,1.97,1220548.5
+reddito_lordo,top001,2014,"misurato (DINA, Guzzardi et al.)",6150247.5,1.85,5545576.8
+reddito_lordo,top001,2015,"misurato (DINA, Guzzardi et al.)",6415305,1.91,4204019.8
+reddito_lordo,top001,2016,esteso con dati fiscali,6937426.3,2.02,2053783.9
+reddito_lordo,top001,2017,esteso con dati fiscali,7275342.3,2.08,2170386.2
+reddito_lordo,top001,2018,esteso con dati fiscali,7315306.1,2.07,2191294.5
+reddito_lordo,top001,2019,esteso con dati fiscali,7373495.9,2.09,2171674.2
+reddito_lordo,top001,2020,esteso con dati fiscali,6277723.6,1.98,1946469.1
+reddito_lordo,top001,2021,esteso con dati fiscali,7646203.1,2.19,2283453.1
+reddito_lordo,top001,2022,esteso con dati fiscali,8299879.1,2.26,2474313.6
+reddito_lordo,top001,2023,esteso con dati fiscali,7356111.8,2,2334247.6
+reddito_lordo,top001,2024,esteso con dati fiscali,7010369.1,1.88,2194761.7
+reddito_lordo,top001,2025,esteso con dati fiscali,7053072.4,1.88,2208130.9
+reddito_lordo,top01,1980,esteso all'indietro (indagine + Alvaredo-Pisano),439808.7,1.47,266614.8
+reddito_lordo,top01,1981,esteso all'indietro (indagine + Alvaredo-Pisano),435679.8,1.48,250678.6
+reddito_lordo,top01,1982,esteso all'indietro (indagine + Alvaredo-Pisano),422649.6,1.45,243184.6
+reddito_lordo,top01,1983,esteso all'indietro (indagine + Alvaredo-Pisano),397480.9,1.36,238009.2
+reddito_lordo,top01,1984,esteso all'indietro (indagine + Alvaredo-Pisano),430120.3,1.43,255908.1
+reddito_lordo,top01,1985,esteso all'indietro (indagine + Alvaredo-Pisano),467520.3,1.53,276156.4
+reddito_lordo,top01,1986,esteso all'indietro (indagine + Alvaredo-Pisano),566525.6,1.82,322040.6
+reddito_lordo,top01,1987,esteso all'indietro (indagine + Alvaredo-Pisano),605851.8,1.9,340656.5
+reddito_lordo,top01,1988,esteso all'indietro (indagine + Alvaredo-Pisano),656428.2,1.99,371948.9
+reddito_lordo,top01,1989,esteso all'indietro (indagine + Alvaredo-Pisano),684119,2.03,388250.8
+reddito_lordo,top01,1990,esteso all'indietro (indagine + Alvaredo-Pisano),667812.1,1.97,384293
+reddito_lordo,top01,1991,esteso all'indietro (indagine + Alvaredo-Pisano),680559.5,2.01,390063.9
+reddito_lordo,top01,1992,esteso all'indietro (indagine + Alvaredo-Pisano),678744.4,2.02,389371.1
+reddito_lordo,top01,1993,esteso all'indietro (indagine + Alvaredo-Pisano),709896.8,2.15,397767.9
+reddito_lordo,top01,1994,esteso all'indietro (indagine + Alvaredo-Pisano),762774.8,2.28,419615.6
+reddito_lordo,top01,1995,esteso all'indietro (indagine + Alvaredo-Pisano),911170,2.66,551301.7
+reddito_lordo,top01,1996,esteso all'indietro (indagine + Alvaredo-Pisano),940965.3,2.69,572688
+reddito_lordo,top01,1997,esteso all'indietro (indagine + Alvaredo-Pisano),954615,2.68,587514.7
+reddito_lordo,top01,1998,esteso all'indietro (indagine + Alvaredo-Pisano),1031363.9,2.86,621394
+reddito_lordo,top01,1999,esteso all'indietro (indagine + Alvaredo-Pisano),918388.6,2.5,503167.1
+reddito_lordo,top01,2000,esteso all'indietro (indagine + Alvaredo-Pisano),1094603.2,2.89,669327.5
+reddito_lordo,top01,2001,esteso all'indietro (indagine + Alvaredo-Pisano),1268113.9,3.28,737635.5
+reddito_lordo,top01,2002,esteso all'indietro (indagine + Alvaredo-Pisano),1139964.9,2.97,685879.2
+reddito_lordo,top01,2003,esteso all'indietro (indagine + Alvaredo-Pisano),1133048.7,2.98,678429.2
+reddito_lordo,top01,2004,"misurato (DINA, Guzzardi et al.)",1081727.6,2.83,713913.1
+reddito_lordo,top01,2005,"misurato (DINA, Guzzardi et al.)",1107010.9,2.89,600805.7
+reddito_lordo,top01,2006,"misurato (DINA, Guzzardi et al.)",1145921.5,2.95,618261.2
+reddito_lordo,top01,2007,"misurato (DINA, Guzzardi et al.)",1063948.5,2.72,536423.6
+reddito_lordo,top01,2008,"misurato (DINA, Guzzardi et al.)",887185.6,2.35,417615.9
+reddito_lordo,top01,2009,"misurato (DINA, Guzzardi et al.)",997147,2.81,528831.4
+reddito_lordo,top01,2010,"misurato (DINA, Guzzardi et al.)",1025592.8,2.88,573146.2
+reddito_lordo,top01,2011,"misurato (DINA, Guzzardi et al.)",1208183.5,3.4,651240.5
+reddito_lordo,top01,2012,"misurato (DINA, Guzzardi et al.)",1439336,4.22,518690.1
+reddito_lordo,top01,2013,"misurato (DINA, Guzzardi et al.)",1281831.1,3.85,534946.8
+reddito_lordo,top01,2014,"misurato (DINA, Guzzardi et al.)",1514294.6,4.55,486471.2
+reddito_lordo,top01,2015,"misurato (DINA, Guzzardi et al.)",1377911.9,4.11,456793.7
+reddito_lordo,top01,2016,esteso con dati fiscali,1450200.5,4.23,490078.9
+reddito_lordo,top01,2017,esteso con dati fiscali,1520139.7,4.34,509399.3
+reddito_lordo,top01,2018,esteso con dati fiscali,1531017.8,4.34,513334.6
+reddito_lordo,top01,2019,esteso con dati fiscali,1530695.9,4.33,510394.6
+reddito_lordo,top01,2020,esteso con dati fiscali,1341899.3,4.22,459642.1
+reddito_lordo,top01,2021,esteso con dati fiscali,1590874.4,4.55,526810.9
+reddito_lordo,top01,2022,esteso con dati fiscali,1720605.2,4.69,566128.8
+reddito_lordo,top01,2023,esteso con dati fiscali,1590845.1,4.33,552292.6
+reddito_lordo,top01,2024,esteso con dati fiscali,1517322,4.08,534502.6
+reddito_lordo,top01,2025,esteso con dati fiscali,1526564.7,4.08,537758.5
+reddito_lordo,top1,1980,esteso all'indietro (indagine + Alvaredo-Pisano),184933.5,6.16,118076.9
+reddito_lordo,top1,1981,esteso all'indietro (indagine + Alvaredo-Pisano),172988.9,5.87,108730.8
+reddito_lordo,top1,1982,esteso all'indietro (indagine + Alvaredo-Pisano),168083.5,5.76,106147.9
+reddito_lordo,top1,1983,esteso all'indietro (indagine + Alvaredo-Pisano),165830,5.66,107340.5
+reddito_lordo,top1,1984,esteso all'indietro (indagine + Alvaredo-Pisano),177500.2,5.92,113398.5
+reddito_lordo,top1,1985,esteso all'indietro (indagine + Alvaredo-Pisano),190491.5,6.25,119697.8
+reddito_lordo,top1,1986,esteso all'indietro (indagine + Alvaredo-Pisano),218934.2,7.03,131167
+reddito_lordo,top1,1987,esteso all'indietro (indagine + Alvaredo-Pisano),231079.9,7.25,137286.2
+reddito_lordo,top1,1988,esteso all'indietro (indagine + Alvaredo-Pisano),252109.2,7.65,149495.9
+reddito_lordo,top1,1989,esteso all'indietro (indagine + Alvaredo-Pisano),263008.1,7.81,155678.1
+reddito_lordo,top1,1990,esteso all'indietro (indagine + Alvaredo-Pisano),261236.6,7.71,156576.8
+reddito_lordo,top1,1991,esteso all'indietro (indagine + Alvaredo-Pisano),264659.1,7.8,157604.5
+reddito_lordo,top1,1992,esteso all'indietro (indagine + Alvaredo-Pisano),264325.4,7.85,157681.7
+reddito_lordo,top1,1993,esteso all'indietro (indagine + Alvaredo-Pisano),268616.1,8.13,157120.5
+reddito_lordo,top1,1994,esteso all'indietro (indagine + Alvaredo-Pisano),282065.7,8.45,161957.8
+reddito_lordo,top1,1995,esteso all'indietro (indagine + Alvaredo-Pisano),314521.4,9.17,171213.8
+reddito_lordo,top1,1996,esteso all'indietro (indagine + Alvaredo-Pisano),326393.7,9.35,177786.6
+reddito_lordo,top1,1997,esteso all'indietro (indagine + Alvaredo-Pisano),335265.8,9.41,183946.8
+reddito_lordo,top1,1998,esteso all'indietro (indagine + Alvaredo-Pisano),352404,9.77,189205.7
+reddito_lordo,top1,1999,esteso all'indietro (indagine + Alvaredo-Pisano),337086.9,9.17,191103.9
+reddito_lordo,top1,2000,esteso all'indietro (indagine + Alvaredo-Pisano),379788,10.01,205470.9
+reddito_lordo,top1,2001,esteso all'indietro (indagine + Alvaredo-Pisano),413227.9,10.7,212563
+reddito_lordo,top1,2002,esteso all'indietro (indagine + Alvaredo-Pisano),387857.1,10.11,206899.5
+reddito_lordo,top1,2003,esteso all'indietro (indagine + Alvaredo-Pisano),383403.6,10.08,203801.1
+reddito_lordo,top1,2004,"misurato (DINA, Guzzardi et al.)",379425.4,9.91,205997
+reddito_lordo,top1,2005,"misurato (DINA, Guzzardi et al.)",376821.9,9.83,204320.3
+reddito_lordo,top1,2006,"misurato (DINA, Guzzardi et al.)",383939.6,9.87,212182.7
+reddito_lordo,top1,2007,"misurato (DINA, Guzzardi et al.)",375964,9.62,214184.3
+reddito_lordo,top1,2008,"misurato (DINA, Guzzardi et al.)",327153,8.67,194780
+reddito_lordo,top1,2009,"misurato (DINA, Guzzardi et al.)",316013.1,8.89,173902.2
+reddito_lordo,top1,2010,"misurato (DINA, Guzzardi et al.)",334153.1,9.39,181023
+reddito_lordo,top1,2011,"misurato (DINA, Guzzardi et al.)",377456.9,10.62,196810.8
+reddito_lordo,top1,2012,"misurato (DINA, Guzzardi et al.)",387908.9,11.39,186398
+reddito_lordo,top1,2013,"misurato (DINA, Guzzardi et al.)",368105.7,11.05,178401.7
+reddito_lordo,top1,2014,"misurato (DINA, Guzzardi et al.)",373993.3,11.23,173037.1
+reddito_lordo,top1,2015,"misurato (DINA, Guzzardi et al.)",353833.3,10.56,175481.6
+reddito_lordo,top1,2016,esteso con dati fiscali,365710.3,10.67,176642.8
+reddito_lordo,top1,2017,esteso con dati fiscali,379437.8,10.84,180892.2
+reddito_lordo,top1,2018,esteso con dati fiscali,382048.5,10.83,182177.4
+reddito_lordo,top1,2019,esteso con dati fiscali,380761.2,10.78,181320.4
+reddito_lordo,top1,2020,esteso con dati fiscali,341832.5,10.76,166167.5
+reddito_lordo,top1,2021,esteso con dati fiscali,391592,11.2,184099.4
+reddito_lordo,top1,2022,esteso con dati fiscali,417885.9,11.39,193081.1
+reddito_lordo,top1,2023,esteso con dati fiscali,399193.1,10.88,189101
+reddito_lordo,top1,2024,esteso con dati fiscali,388698.3,10.45,189139.3
+reddito_lordo,top1,2025,esteso con dati fiscali,391066,10.45,190291.4
+reddito_lordo,top10,1980,esteso all'indietro (indagine + Alvaredo-Pisano),84343.9,28.1,55701
+reddito_lordo,top10,1981,esteso all'indietro (indagine + Alvaredo-Pisano),81544.1,27.69,57140.3
+reddito_lordo,top10,1982,esteso all'indietro (indagine + Alvaredo-Pisano),80251.2,27.49,56855.7
+reddito_lordo,top10,1983,esteso all'indietro (indagine + Alvaredo-Pisano),80289.6,27.41,56523.1
+reddito_lordo,top10,1984,esteso all'indietro (indagine + Alvaredo-Pisano),83537,27.85,57500.9
+reddito_lordo,top10,1985,esteso all'indietro (indagine + Alvaredo-Pisano),86339.5,28.31,57542.9
+reddito_lordo,top10,1986,esteso all'indietro (indagine + Alvaredo-Pisano),91591.8,29.41,57449.6
+reddito_lordo,top10,1987,esteso all'indietro (indagine + Alvaredo-Pisano),96016.3,30.11,60205.4
+reddito_lordo,top10,1988,esteso all'indietro (indagine + Alvaredo-Pisano),102779,31.2,62750.1
+reddito_lordo,top10,1989,esteso all'indietro (indagine + Alvaredo-Pisano),106323.1,31.56,64199.7
+reddito_lordo,top10,1990,esteso all'indietro (indagine + Alvaredo-Pisano),107097.9,31.62,65102.5
+reddito_lordo,top10,1991,esteso all'indietro (indagine + Alvaredo-Pisano),107086.1,31.56,64259.4
+reddito_lordo,top10,1992,esteso all'indietro (indagine + Alvaredo-Pisano),107369.5,31.89,64697.3
+reddito_lordo,top10,1993,esteso all'indietro (indagine + Alvaredo-Pisano),107099.5,32.41,64203.2
+reddito_lordo,top10,1994,esteso all'indietro (indagine + Alvaredo-Pisano),109796.2,32.88,64785.5
+reddito_lordo,top10,1995,esteso all'indietro (indagine + Alvaredo-Pisano),115639,33.7,66290.3
+reddito_lordo,top10,1996,esteso all'indietro (indagine + Alvaredo-Pisano),119131.4,34.11,67399.5
+reddito_lordo,top10,1997,esteso all'indietro (indagine + Alvaredo-Pisano),122507.4,34.37,68808.2
+reddito_lordo,top10,1998,esteso all'indietro (indagine + Alvaredo-Pisano),125979.1,34.94,70008
+reddito_lordo,top10,1999,esteso all'indietro (indagine + Alvaredo-Pisano),127082.3,34.56,72221.4
+reddito_lordo,top10,2000,esteso all'indietro (indagine + Alvaredo-Pisano),135239.8,35.66,73891.2
+reddito_lordo,top10,2001,esteso all'indietro (indagine + Alvaredo-Pisano),140180.7,36.31,74864.8
+reddito_lordo,top10,2002,esteso all'indietro (indagine + Alvaredo-Pisano),136703.9,35.63,74690.4
+reddito_lordo,top10,2003,esteso all'indietro (indagine + Alvaredo-Pisano),134950.8,35.49,73890.5
+reddito_lordo,top10,2004,"misurato (DINA, Guzzardi et al.)",136779.9,35.74,75266.8
+reddito_lordo,top10,2005,"misurato (DINA, Guzzardi et al.)",134330.2,35.03,73959.6
+reddito_lordo,top10,2006,"misurato (DINA, Guzzardi et al.)",136964.4,35.2,74156.2
+reddito_lordo,top10,2007,"misurato (DINA, Guzzardi et al.)",138450.3,35.41,76717.4
+reddito_lordo,top10,2008,"misurato (DINA, Guzzardi et al.)",127451.6,33.79,73052
+reddito_lordo,top10,2009,"misurato (DINA, Guzzardi et al.)",119836.2,33.73,70172.7
+reddito_lordo,top10,2010,"misurato (DINA, Guzzardi et al.)",123104,34.58,68943.5
+reddito_lordo,top10,2011,"misurato (DINA, Guzzardi et al.)",125337.8,35.25,67453.8
+reddito_lordo,top10,2012,"misurato (DINA, Guzzardi et al.)",122935.7,36.08,64302.7
+reddito_lordo,top10,2013,"misurato (DINA, Guzzardi et al.)",120454.9,36.15,64004.7
+reddito_lordo,top10,2014,"misurato (DINA, Guzzardi et al.)",119098.6,35.75,62873.9
+reddito_lordo,top10,2015,"misurato (DINA, Guzzardi et al.)",117041.6,34.93,64295.5
+reddito_lordo,top10,2016,esteso con dati fiscali,119734,34.92,65342.2
+reddito_lordo,top10,2017,esteso con dati fiscali,122839.6,35.11,66614
+reddito_lordo,top10,2018,esteso con dati fiscali,123365.2,34.96,67072.9
+reddito_lordo,top10,2019,esteso con dati fiscali,123142.6,34.86,67184.4
+reddito_lordo,top10,2020,esteso con dati fiscali,111768.9,35.18,60553.2
+reddito_lordo,top10,2021,esteso con dati fiscali,123726.2,35.4,65946.1
+reddito_lordo,top10,2022,esteso con dati fiscali,129180.7,35.21,68714.2
+reddito_lordo,top10,2023,esteso con dati fiscali,125814.3,34.28,68875.5
+reddito_lordo,top10,2024,esteso con dati fiscali,125010.9,33.6,69927.6
+reddito_lordo,top10,2025,esteso con dati fiscali,125772.4,33.6,70353.5
+reddito_lordo,tutti,1980,esteso all'indietro (indagine + Alvaredo-Pisano),30012.4,100,0
+reddito_lordo,tutti,1981,esteso all'indietro (indagine + Alvaredo-Pisano),29448.6,100,0
+reddito_lordo,tutti,1982,esteso all'indietro (indagine + Alvaredo-Pisano),29188.1,100,0
+reddito_lordo,tutti,1983,esteso all'indietro (indagine + Alvaredo-Pisano),29296.4,100,0
+reddito_lordo,tutti,1984,esteso all'indietro (indagine + Alvaredo-Pisano),29998,100,0
+reddito_lordo,tutti,1985,esteso all'indietro (indagine + Alvaredo-Pisano),30493,100,0
+reddito_lordo,tutti,1986,esteso all'indietro (indagine + Alvaredo-Pisano),31147.6,100,0
+reddito_lordo,tutti,1987,esteso all'indietro (indagine + Alvaredo-Pisano),31884.5,100,0
+reddito_lordo,tutti,1988,esteso all'indietro (indagine + Alvaredo-Pisano),32945.1,100,0
+reddito_lordo,tutti,1989,esteso all'indietro (indagine + Alvaredo-Pisano),33693,100,0
+reddito_lordo,tutti,1990,esteso all'indietro (indagine + Alvaredo-Pisano),33869,100,0
+reddito_lordo,tutti,1991,esteso all'indietro (indagine + Alvaredo-Pisano),33936.1,100,0
+reddito_lordo,tutti,1992,esteso all'indietro (indagine + Alvaredo-Pisano),33667.8,100,0
+reddito_lordo,tutti,1993,esteso all'indietro (indagine + Alvaredo-Pisano),33049.3,100,0
+reddito_lordo,tutti,1994,esteso all'indietro (indagine + Alvaredo-Pisano),33393.5,100,0
+reddito_lordo,tutti,1995,esteso all'indietro (indagine + Alvaredo-Pisano),34317.5,100,0
+reddito_lordo,tutti,1996,esteso all'indietro (indagine + Alvaredo-Pisano),34924.3,100,0
+reddito_lordo,tutti,1997,esteso all'indietro (indagine + Alvaredo-Pisano),35642.8,100,0
+reddito_lordo,tutti,1998,esteso all'indietro (indagine + Alvaredo-Pisano),36060.7,100,0
+reddito_lordo,tutti,1999,esteso all'indietro (indagine + Alvaredo-Pisano),36766.6,100,0
+reddito_lordo,tutti,2000,esteso all'indietro (indagine + Alvaredo-Pisano),37927.5,100,0
+reddito_lordo,tutti,2001,esteso all'indietro (indagine + Alvaredo-Pisano),38608.6,100,0
+reddito_lordo,tutti,2002,esteso all'indietro (indagine + Alvaredo-Pisano),38369.5,100,0
+reddito_lordo,tutti,2003,esteso all'indietro (indagine + Alvaredo-Pisano),38022.1,100,0
+reddito_lordo,tutti,2004,"misurato (DINA, Guzzardi et al.)",38272.1,100,0
+reddito_lordo,tutti,2005,"misurato (DINA, Guzzardi et al.)",38347.9,100,0
+reddito_lordo,tutti,2006,"misurato (DINA, Guzzardi et al.)",38908.6,100,0
+reddito_lordo,tutti,2007,"misurato (DINA, Guzzardi et al.)",39096.4,100,0
+reddito_lordo,tutti,2008,"misurato (DINA, Guzzardi et al.)",37718,100,0
+reddito_lordo,tutti,2009,"misurato (DINA, Guzzardi et al.)",35531,100,0
+reddito_lordo,tutti,2010,"misurato (DINA, Guzzardi et al.)",35596,100,0
+reddito_lordo,tutti,2011,"misurato (DINA, Guzzardi et al.)",35557.9,100,0
+reddito_lordo,tutti,2012,"misurato (DINA, Guzzardi et al.)",34071.7,100,0
+reddito_lordo,tutti,2013,"misurato (DINA, Guzzardi et al.)",33320.6,100,0
+reddito_lordo,tutti,2014,"misurato (DINA, Guzzardi et al.)",33317.8,100,0
+reddito_lordo,tutti,2015,"misurato (DINA, Guzzardi et al.)",33506.6,100,0
+reddito_lordo,tutti,2016,esteso con dati fiscali,34289,100,0
+reddito_lordo,tutti,2017,esteso con dati fiscali,34990.2,100,0
+reddito_lordo,tutti,2018,esteso con dati fiscali,35283.9,100,0
+reddito_lordo,tutti,2019,esteso con dati fiscali,35326.9,100,0
+reddito_lordo,tutti,2020,esteso con dati fiscali,31773.3,100,0
+reddito_lordo,tutti,2021,esteso con dati fiscali,34952.5,100,0
+reddito_lordo,tutti,2022,esteso con dati fiscali,36683.6,100,0
+reddito_lordo,tutti,2023,esteso con dati fiscali,36700.3,100,0
+reddito_lordo,tutti,2024,esteso con dati fiscali,37202.5,100,0
+reddito_lordo,tutti,2025,esteso con dati fiscali,37429.1,100,0

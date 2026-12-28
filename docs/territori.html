@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comuni, province e regioni - Ricchezza Italia</title><meta name="description" content="Reddito medio e mediano, percentili, Gini e quota dell'1% più ricco per ogni comune, provincia e regione d'Italia, dal 2000."><meta property="og:title" content="Comuni, province e regioni"><meta property="og:description" content="Reddito medio e mediano, percentili, Gini e quota dell'1% più ricco per ogni comune, provincia e regione d'Italia, dal 2000.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='1' y='11' width='3' height='4' fill='%23111'/><rect x='6' y='9' width='3' height='6' fill='%23111'/><rect x='11' y='1' width='4' height='14' fill='%232a78d6'/></svg>">
+<link rel="stylesheet" href="css/stile.css"></head><body><div class="layout"><header class="side"></header><main>
+<h1>Comuni, province, regioni</h1>
+<p class="testo">Quanto si dichiara, e quanto è diseguale, in ogni posto d'Italia. Cerca un comune, una provincia o una regione, oppure scegli dalla mappa.</p>
+<div class="cerca"><label for="q" class="nota">Cerca un territorio</label><input type="search" id="q" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="el" placeholder="es. Macerata"><ul id="el" role="listbox" hidden></ul></div>
+<section id="scheda" style="margin-top:2rem"></section>
+<section><h2>La mappa</h2><div class="campo"><div><label for="ind">Indicatore</label><select id="ind"></select></div><div><button class="b" id="zoom"></button></div></div>
+<div class="due"><div class="graf"><canvas id="mappa" role="img" aria-label="Mappa dei comuni italiani colorata secondo l'indicatore scelto"></canvas><div class="tip" id="tm"></div><div class="scala" id="scala"></div><p class="nota" id="nm"></p></div>
+<div><h3 id="tcl"></h3><div class="campo"><div><label for="dove">Dove</label><select id="dove"></select></div><div><button class="b" id="verso"></button></div></div><div class="scorri"><table id="cl"></table></div><p class="nota">Solo comuni con almeno 1.000 contribuenti: in quelli più piccoli bastano poche persone per spostare i valori.</p></div></div></section>
+</main></div><script src="dati/italia.js"></script><script src="dati/comuni.js"></script><script src="js/distribuzione.js"></script><script src="js/comune.js"></script><script src="js/territori.js"></script><script src="dati/mappa.js" async onload="mappaPronta()"></script></body></html>
