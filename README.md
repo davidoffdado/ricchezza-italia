@@ -1,6 +1,8 @@
 # Le disuguaglianze economiche in Italia
 
-Sito: https://davidoffdado.github.io/ricchezza-italia/
+Sito: https://www.davidruffini.com/disuguaglianze/
+
+L'indirizzo davidoffdado.github.io/ricchezza-italia rimanda lì. Per pubblicare una modifica: push di questa repo, poi `npm run deploy` nella cartella `personal-website`, che copia `docs/`.
 
 Portale su redditi, patrimoni e disuguaglianze in Italia: media, mediana, percentili, Gini e quote per ogni comune, provincia e regione, con calcolatori, serie storiche e una guida agli indici.
 
