@@ -2,7 +2,7 @@
 
 Portale su redditi, patrimoni e disuguaglianze in Italia: media, mediana, percentili, Gini e quote per ogni comune, provincia e regione, con calcolatori, serie storiche e una guida agli indici.
 
-Il sito è in `docs/` (HTML, CSS e JavaScript, nessuna libreria). Si apre anche con un doppio clic su `docs/index.html`.
+Il sito è in `docs/` (HTML, CSS e JavaScript, nessuna libreria; caratteri Source Serif 4 e Source Sans 3, licenza OFL, in `docs/font/`). Si apre anche con un doppio clic su `docs/index.html`.
 
 ## Aggiornare i dati
 

@@ -1,51 +1,53 @@
-const R = distribuzione(I.classi.IT, I.forma, I.tagli), P = patrimonio(I.bce), wp = I.wid.patrimonio, w1 = ult(wp.top1.quota), ws = ult(wp.top1.soglia);
-const trim = ult(I.bce.trim).replace(/(\d+)-Q(\d)/, (_, a, q) => ['marzo', 'giugno', 'settembre', 'dicembre'][q - 1] + ' ' + a);
-const M = {
-  reddito: { D: R, chi: 'contribuenti', uno: 'contribuente', verbo: 'dichiara', dec: [...Array(10)].map((_, i) => 100 * (R.L((i + 1) / 10) - R.L(i / 10))),
-    top1: 100 * (1 - R.L(.99)), pmin: .5, pmax: .999, x0: 25000, xmax: 300000, soglie: [.5, .75, .9, .95, .99, .999],
-    n0: `Redditi lordi dichiarati ai fini Irpef nel ${I.anno}, individui (${num(R.n / 1e6, 1)} milioni di contribuenti). Mancano l'evasione, quasi tutte le rendite finanziarie e gli autonomi in regime forfettario.`,
-    dove: "Scrivi il tuo reddito lordo annuo (nella dichiarazione si chiama reddito complessivo). Il calcolo avviene nel tuo browser: non viene inviato né salvato nulla.", lx: 'Reddito lordo annuo, in euro',
-    nx: 'Il confronto è con gli altri contribuenti, uno per uno. Non tiene conto di quante persone vivono con il tuo reddito.', np: 'Stime a partire dalle classi di reddito pubblicate dal MEF. La soglia dello 0,1% è la più incerta.' },
-  patrimonio: { D: P, chi: 'famiglie', uno: 'famiglia', verbo: 'possiede', dec: I.bce.decimi, top1: w1, pmin: .5, pmax: .95, x0: 180000, xmax: 2000000, soglie: [.5, .6, .7, .8, .9, .95],
-    n0: `Patrimonio netto delle famiglie a ${trim}, conti distributivi della BCE e della Banca d'Italia. Il dato sull'1% viene da un'altra fonte: riguarda gli adulti (non le famiglie) e si ferma al 2016, l'ultimo anno misurato con i dati sulle successioni. Sulle quattro famiglie più povere la BCE dà solo il totale a coppie: qui è diviso a metà.`,
-    dove: 'Somma quello che possiede la tua famiglia (casa, risparmi, investimenti, quote di aziende) e togli i debiti, mutuo compreso. Il calcolo avviene nel tuo browser: non viene inviato né salvato nulla.', lx: 'Patrimonio netto della famiglia, in euro',
-    nx: 'Stima: la BCE pubblica le soglie di alcuni gruppi, i valori in mezzo sono interpolati. Sopra il 10% più ricco la stima è più incerta.',
-    np: `La soglia del 5% è stimata, le altre sono pubblicate dalla BCE. Per l'1% la BCE non dà un numero: secondo i dati sulle successioni nel 2016 servivano circa ${euroT(ws)} per adulto (euro ${I.anno + 1}).` } };
-let mod = location.hash === '#patrimonio' ? 'patrimonio' : 'reddito';
-// cursore: scala più fitta in basso
-const daCur = (t, mx) => Math.pow(t / 1000, 2.2) * mx, aCur = (x, mx) => 1000 * Math.pow(Math.min(x / mx, 1), 1 / 2.2);
-const quota = q => perc(q * 100, q < .0095 ? 1 : q * 100 % 1 > .05 ? 1 : 0);
-function dove(x) { const m = M[mod], r = Math.min(m.D.rango(x), .9999), su = 1 - r, n = Math.min(Math.max(Math.round(r * 100), 0), 99), md = m.D.q(.5);
-  const cima = su < .1 ? ` Sei ${su < .01 ? 'nel gruppo più ricco, meno dell\'1%' : art('nel', quota(su)) + ' più ricco'}.` : '';
-  $('#rx').innerHTML = `${mod === 'reddito' ? 'Dichiari' : 'La tua famiglia ha'} più di <b>${n} ${m.chi} su 100</b>.${cima} ${x >= md ? `È circa ${num(x / md, 1)} volte il valore di chi sta a metà (${euro(arr(md))}).` : `Chi sta esattamente a metà ha ${euro(arr(md))}.`}`; }
-function soglia(p) { const m = M[mod]; $('#rp').innerHTML = `Per stare ${art('nel', quota(1 - p), t => `<b>${t} più ricco</b>`)} servono almeno <b>${euroT(m.D.q(p))}</b>${mod === 'reddito' ? " l'anno lordi" : ' di patrimonio netto'}. Questo gruppo ha ${art('il', perc(100 * (1 - m.D.L(p)), 0), gr)} ${mod === 'reddito' ? 'dei redditi' : 'del patrimonio'}.`; }
-const alt = p => 1.75 * M[mod].D.q(p) / M[mod].D.media, P_MIN = [...Array(60)].map((_, i) => (i + .5) / 60).concat([.995, .999]);
-const metri = h => h < 1 ? num(Math.round(h * 100)) + ' centimetri' : num(h, h < 10 ? 2 : 0) + ' metri';
-function parata(i) { const m = M[mod], p = P_MIN[i], v = m.D.q(p), t = i < 60 ? `Al minuto ${i}` : i === 60 ? 'A 18 secondi dalla fine' : 'A meno di 4 secondi dalla fine';
-  $('#rm').innerHTML = `${t} passa chi ${m.verbo} ${euroT(v)}: è alto <b>${metri(alt(p))}</b>.`;
-  document.querySelectorAll('#par rect').forEach((r, k) => r.setAttribute('fill', k === i ? 'var(--tema)' : '#cfcfcf')); }
-function disegnaParata() { const el = $('#par'), n = +$('#ms').max + 1, W = Math.max(el.clientWidth, 280), H = 260, mx = Math.max(...P_MIN.slice(0, n).map(alt)), b = H - 22, g = (W - 46) / n, Y = h => b - h / mx * (b - 12);
-  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Altezze delle persone nella parata, dalla più povera alla più ricca">${P_MIN.slice(0, n).map((p, i) => { const h = alt(p); return `<rect x="${(46 + i * g).toFixed(1)}" y="${Y(h)}" width="${Math.max(g - 2, 1.5).toFixed(1)}" height="${Math.max(b - Y(h), 1)}" fill="#cfcfcf"/>`; }).join('')}
-  <line x1="46" x2="${W}" y1="${Y(1.75)}" y2="${Y(1.75)}" stroke="#111" stroke-dasharray="3 3"/><text x="48" y="${Y(1.75) - 6}" class="et">altezza media: 1,75 m</text><text x="40" y="${Y(mx) + 10}" text-anchor="end">${num(mx, 0)} m</text>
-  <text x="46" y="${H - 5}">inizio</text><text x="${46 + g * 30}" y="${H - 5}" text-anchor="middle">30 minuti</text><text x="${W}" y="${H - 5}" text-anchor="end">fine</text></svg>`;
-  $('svg', el).onpointermove = $('svg', el).onpointerdown = e => { const r = $('svg', el).getBoundingClientRect(), i = Math.floor(((e.clientX - r.left) * W / r.width - 46) / g); if (i >= 0 && i < n) { $('#ms').value = i; parata(i); } };
-  parata(+$('#ms').value); }
-function tutto() { const m = M[mod], D = m.D, d = m.dec; document.body.className = mod;
-  document.querySelectorAll('.interruttore button').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === mod));
-  const cosa = mod === 'reddito' ? 'dei redditi' : 'del patrimonio';
-  $('#numeri').innerHTML = `<div><b>${perc(100 * D.L(.5), 0)}</b><span>${cosa} ${mod === 'reddito' ? 'va alla' : 'è della'} <strong>metà più povera</strong></span></div><div><b>${perc(100 * (1 - D.L(.9)), 0)}</b><span>${cosa} ${mod === 'reddito' ? 'va al' : 'è del'} <strong>10% più ricco</strong></span></div><div><b>${perc(m.top1, 0)}</b><span>${cosa} ${mod === 'reddito' ? 'va all' : 'è dell'}'<strong>1% più ricco</strong>${mod === 'patrimonio' ? ' (2016)' : ''}</span></div>`;
-  $('#nota0').textContent = m.n0;
-  $('#t10').innerHTML = `Mettiamo in fila ${mod === 'reddito' ? 'i contribuenti dal più povero al più ricco, dividiamoli' : 'le famiglie dalla più povera alla più ricca, dividiamole'} in dieci gruppi uguali e facciamo finta che ogni gruppo sia una persona. In una società perfettamente uguale avrebbero 10 euro a testa. In Italia la più ricca ne ha <b>${Math.round(d[9])}</b>, le cinque più povere insieme <b>${Math.round(100 * D.L(.5))}</b>.`;
-  $('#dieci').innerHTML = d.map((v, i) => `<div class="p"><div class="mon">${'<i></i>'.repeat(Math.round(v))}</div><b>${v < 1 ? num(v, 1) : num(v)} €</b><div class="omino">${i + 1}ª</div></div>`).join('');
-  $('#tdove').textContent = m.dove; $('#lx').textContent = m.lx; $('#nx').textContent = m.nx; $('#np').textContent = m.np;
-  $('#x').value = mig(m.x0); $('#xs').value = aCur(m.x0, m.xmax); dove(m.x0);
-  const ps = $('#ps'); ps.min = 0; ps.max = 1000; ps.value = mod === 'reddito' ? 259 : 699; muoviP();
-  $('#tp').innerHTML = `<thead><tr><th>Gruppo</th><th>Quanto serve</th><th>Quanto ha il gruppo</th></tr></thead><tbody>${m.soglie.map(p => `<tr><td>${p === .5 ? 'metà più ricca' : quota(1 - p) + ' più ricco'}</td><td>${euro(arr(D.q(p)))}</td><td>${perc(100 * (1 - D.L(p)), 0)}</td></tr>`).join('')}</tbody>`;
-  $('#tpar').innerHTML = `Immagina che ${mod === 'reddito' ? 'tutti i contribuenti sfilino' : 'tutte le famiglie sfilino'} davanti a te in un'ora, ${mod === 'reddito' ? 'dal più povero al più ricco' : 'dalla più povera alla più ricca'}. L'altezza di ognuno dipende da quanto ha: chi ha esattamente la media (${euro(arr(D.media))}) è alto 1 metro e 75. Per vedere passare qualcuno di altezza media bisogna aspettare <b>${Math.round(60 * D.rango(D.media))} minuti</b>.`;
-  $('#ms').max = mod === 'reddito' ? 61 : 59; $('#ms').value = 30; disegnaParata(); }
-function muoviP() { const m = M[mod], t = $('#ps').value / 1000; let q = (1 - m.pmin) * Math.pow((1 - m.pmax) / (1 - m.pmin), t); q = q > .02 ? Math.round(q * 100) / 100 : Math.round(q * 1000) / 1000; soglia(1 - q); }
-document.querySelectorAll('.interruttore button').forEach(b => b.onclick = () => { mod = b.dataset.m; history.replaceState(null, '', mod === 'patrimonio' ? '#patrimonio' : location.pathname); tutto(); });
-$('#x').oninput = e => { const v = leggiEuro(e.target.value); if (v != null) { $('#xs').value = aCur(Math.max(v, 0), M[mod].xmax); dove(v); } };
-$('#xs').oninput = e => { const x = arr(daCur(+e.target.value, M[mod].xmax)); $('#x').value = mig(x); dove(x); };
-$('#ps').oninput = muoviP; $('#ms').oninput = e => parata(+e.target.value);
-ridisegna(tutto);
+/* Prima pagina */
+const C = window.COMUNI, perId = new Map(C.map(c => [c[0], c])), K = I.campi, ix = k => K.indexOf(k), IT = K.map((_, j) => ult(I.serie.IT[j])), RD = distribuzione(I.classi.IT, I.forma, I.tagli), PT = patrimonio(I.bce);
+const regDi = c => I.province[c[2]].regione, regioni = [...new Set(Object.values(I.province).map(p => p.regione))].sort(), vr = r => K.map((_, j) => ult(I.serie[r][j]));
+const decR = [...Array(10)].map((_, i) => 100 * (RD.L((i + 1) / 10) - RD.L(i / 10))), decP = I.bce.decimi;
+const CSVF = [["redditi_comuni_" + I.anno + ".csv", "Redditi dei comuni, " + I.anno], ["redditi_comuni_2000_oggi.csv.gz", "Redditi dei comuni, 2000-" + I.anno], ["redditi_italia_regioni_province.csv", "Redditi di regioni e province"], ["bce_patrimonio_netto.csv", "Patrimonio delle famiglie, BCE"], ["shiw_patrimonio_regioni.csv", "Patrimonio per regione, stime"], ["istat_regioni.csv", "Reddito netto delle famiglie, Istat"]];
+const scarica = f => "<a href='dati/csv/" + f[0] + "' download>" + f[1] + "</a>";
+const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/['’]/g, " ").trim();
+/* ricerca di un comune */
+function cerca(inp, ul, cb) { let t = []; const via = () => ul.hidden = true; inp.oninput = () => { const k = norm(inp.value); if (!k) return via(); t = C.filter(c => norm(c[1]).includes(k)).sort((a, b) => norm(b[1]).startsWith(k) - norm(a[1]).startsWith(k) || b[3][0] - a[3][0]).slice(0, 8); ul.innerHTML = t.map((c, i) => "<li data-i=" + i + ">" + esc(c[1]) + " (" + c[2] + ")</li>").join("") || "<li>Nessun comune trovato</li>"; ul.hidden = false; };
+  const ok = i => { if (t[i]) { inp.value = t[i][1]; via(); cb(t[i]); } }; inp.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); ok(0); } if (e.key === "Escape") via(); }; ul.onpointerdown = e => { const l = e.target.closest("[data-i]"); if (l) { e.preventDefault(); ok(+l.dataset.i); } }; inp.onblur = via; }
+document.querySelectorAll("[data-v]").forEach(e => { e.innerHTML = Function("return " + e.dataset.v)(); });
+const j = ix('p50'), TG = [15000, 18000, IT[j], 24000, 27000], CO = ['#8f4a12', '#c27a2c', '#dcb36a', '#7fb8ae', '#2f8a80', '#0c524c'], clv = v => v == null ? '#9aa5a2' : CO[TG.filter(t => v >= t).length], tot = c => c[3][0] * c[3][ix('media')];
+const legenda = ['sotto ' + euro(TG[0]), ...TG.slice(1).map((t, i) => mig(Math.round(TG[i])) + ' - ' + mig(Math.round(t))), 'oltre ' + euro(TG[4])].map((t, i) => `<span><i style="background:${CO[i]}"></i>${t}</span>`).join('');
+$('#lg').innerHTML = '<b style="width:100%">Reddito mediano</b>' + legenda; $('#lg2').innerHTML = legenda;
+/* mappa a punte, vista inclinata */
+const M = window.MAPPA, INCL = .74, F = C.filter(c => M.comuni[c[0]]).map(c => { const g = M.comuni[c[0]].reduce((p, q) => q.length > p.length ? q : p); let x = 0, y = 0; for (let i = 0; i < g.length; i += 2) { x += g[i]; y += g[i + 1]; } return { c, x: 2 * x / g.length, y: 2 * y / g.length, t: tot(c) }; }).sort((a, b) => a.y - b.y), mxT = Math.max(...F.map(f => f.t));
+const terra = new Path2D(); F.forEach(f => M.comuni[f.c[0]].forEach(a => { for (let i = 0; i < a.length; i += 2) terra[i ? 'lineTo' : 'moveTo'](a[i], a[i + 1]); terra.closePath(); })); const reg = new Path2D(); M.regioni.forEach(a => { for (let i = 0; i < a.length; i += 2) reg[i ? 'lineTo' : 'moveTo'](a[i], a[i + 1]); });
+let scelto = null, cresci = 1, G = {};
+function punte() { const cv = $('#m'), W0 = cv.clientWidth, tel = W0 < 820, L = tel ? W0 - 24 : Math.min(W0 * .6, 840), k = L / M.w, alt = L * (tel ? .42 : .345), H = M.h * k * INCL + (tel ? 90 : 120), [g, W] = tela(cv, H), ox = tel ? 12 : Math.min(W - L - 20, W / 2 + 620 - L), oy = tel ? 80 : 100;
+  G = { px: f => ox + f.x * k, py: f => oy + f.y * k * INCL, h: f => f.t / mxT * alt * cresci, l: tel ? 1.6 : 3 };
+  g.save(); g.translate(ox, oy); g.scale(k, k * INCL); g.fillStyle = '#fff'; g.strokeStyle = '#fff'; g.lineWidth = .5 / k; g.fill(terra); g.stroke(terra); g.strokeStyle = '#b9c5c1'; g.lineWidth = 1 / k; g.stroke(reg); g.restore();
+  F.forEach(f => { const x = G.px(f), y = G.py(f), h = Math.max(G.h(f), .7), l = Math.min(.7 + h / 9, G.l), c = clv(f.c[3][j]); g.beginPath(); g.moveTo(x - l, y); g.lineTo(x, y - h); g.lineTo(x + l, y); g.closePath(); g.globalAlpha = .82; g.fillStyle = c; g.fill(); g.globalAlpha = 1; if (h > 6) { g.strokeStyle = c; g.lineWidth = .8; g.stroke(); } });
+  if (cresci === 1) { ['Roma', 'Milano', 'Napoli', 'Palermo', 'Torino', 'Genova', 'Bologna', 'Bari'].slice(0, tel ? 4 : 8).forEach(n => { const f = F.find(f => f.c[1] === n), x = G.px(f), y = G.py(f) - G.h(f), sx = ['Genova', 'Torino', 'Napoli', 'Palermo'].includes(n); g.lineWidth = 3; g.strokeStyle = '#ffffffcc'; const testo = [n, num(f.t / 1e9, f.t < 1e10 ? 1 : 0) + ' miliardi']; testo.forEach((t, i) => { const X = x + (sx ? -7 : 7), Y = y + 10 + 15 * i; g.font = `${i ? 400 : 600} 14px "Source Sans",Arial`; g.textAlign = sx ? 'right' : 'left'; g.strokeText(t, X, Y); scrivi(g, t, X, Y, i ? 400 : 600, 14, sx ? 'right' : 'left'); }); });
+    const s = F.find(f => f.c === scelto); if (s) { g.strokeStyle = '#16211f'; g.lineWidth = 2; g.beginPath(); g.ellipse(G.px(s), G.py(s), 8, 6, 0, 0, 7); g.stroke(); } } }
+suggerisci($('#m'), (x, y) => { let m = null, d = 9; F.forEach(f => { const a = G.px(f), b = G.py(f), e = Math.hypot(x - a, y > b ? y - b : Math.max(b - G.h(f) - y, 0)); if (e < d) { d = e; m = f; } }); return m; }, f => `<b>${esc(f.c[1])}</b> (${f.c[2]})<br>reddito totale ${f.t >= 1e9 ? num(f.t / 1e9, 1) + ' miliardi' : num(f.t / 1e6, 0) + ' milioni'} di €<br>reddito mediano ${euro(f.c[3][j])}`, f => apri(f.c));
+function apri(c) { scelto = c; const v = c[3]; $('#esito').innerHTML = `<b>${esc(c[1])}</b> (${c[2]}): ${mig(v[0])} contribuenti, reddito mediano ${euro(v[j])}, medio ${euro(v[ix('media')])}. <a href="territori.html#c=${c[0]}">Scheda completa</a>`; punte(); }
+cerca($('#q'), $('#el'), apri);
+/* fasce larghe quanto la quota */
+const fascia = (el, d, col) => { el.innerHTML = d.map((v, i) => `<i style="flex:0 1 ${Math.max(v, 0)}%;background:${col[i]}${v < 5 ? ';padding:0' : ''}" title="${i + 1}° decimo: ${num(v, 1)}%">${v >= 5 ? num(v, 0) + (i === 9 ? '%' : '') : ''}</i>`).join(''); };
+fascia($('#r1'), decR, ['#dbe9e6', '#c6ddd8', '#acd0c8', '#5f9f95', '#4f9288', '#40857b', '#32786e', '#246b62', '#175e56', '#0c524c']); fascia($('#r2'), decP, ['#f3e4c8', '#ecd5ab', '#e2c086', '#b98440', '#ad7734', '#a26a29', '#985f20', '#8f5519', '#834a12', '#6d390a']);
+/* quadrati */
+const md = ult(I.bce.media), som = (a, b) => decP.slice(a, b).reduce((s, v) => s + v, 0) / 100 * md * 10 / (b - a), GR = [['metà più povera', som(0, 5), '#dcb36a'], ['fascia di mezzo, dal 50 al 90%', som(5, 9), '#dcb36a'], ['10% più ricco', som(9, 10), '#dcb36a']];
+function quadrati() { const S = Math.min($('#qd').clientWidth * (innerWidth < 820 ? .42 : .5), 540); $('#qd').innerHTML = GR.map(([n, v, c]) => { const l = S * Math.sqrt(v / GR[2][1]); return `<div style="width:${Math.max(l, innerWidth < 820 ? 78 : 170)}px"><i style="width:${l}px;height:${l}px;margin-top:${S - l}px;background:${c}"></i><b>${euroT(v)}</b><span>${n}</span></div>`; }).join(''); }
+/* cento contribuenti */
+const Q = [...Array(100)].map((_, i) => i < 99 ? RD.q((i + .5) / 100) : 100 * RD.media * (1 - RD.L(.99))); let mio = 60, B = {};
+function cento() { const cv = $('#cento'), tel = cv.clientWidth < 820, H = tel ? 340 : 520, [g, W] = tela(cv, H), m = tel ? 12 : 30, l = (W - 2 * m) / 100, b = H - 30, Y = v => (b - 40) * v / Q[99]; B = { m, l };
+  Q.forEach((v, i) => { g.fillStyle = i === mio ? '#b4671e' : i === 99 ? '#0c524c' : '#7fa9a2'; g.fillRect(m + i * l, b - Math.max(Y(v), 1), Math.max(l - (tel ? 1 : 3), 1), Math.max(Y(v), 1)); });
+  g.fillStyle = '#16211f'; g.fillRect(m, b, W - 2 * m, 1); scrivi(g, 'il più povero', m, H - 9, 400, 15); scrivi(g, 'il più ricco', W - m, H - 9, 400, 15, 'right');
+  scrivi(g, euro(arr(Q[99])), W - m - l - 8, b - Y(Q[99]) + 16, 600, tel ? 16 : 22, 'right'); scrivi(g, "in media nell'1% più ricco", W - m - l - 8, b - Y(Q[99]) + 38, 400, 15, 'right');
+  const x = m + (mio + .5) * l, y = b - Y(Q[mio]) - 8; if (mio < 96) { scrivi(g, 'tu', x, y, 600, 18, 'center', '#8a4a0f'); } if (Math.abs(mio - 49) > 5) { const xm = m + 50 * l; g.fillStyle = '#16211f'; g.fillRect(xm, b - Y(Q[49]) - 46, 1, 42); scrivi(g, 'a metà: ' + euro(IT[j]), xm - 6, b - Y(Q[49]) - 34, 400, 15, 'right'); } }
+suggerisci($('#cento'), x => { const i = Math.floor((x - B.m) / B.l); return i >= 0 && i < 100 ? { i } : null; }, o => `${o.i + 1}° su 100<br><b>${euro(arr(Q[o.i]))}</b>`);
+const io = () => { const x = leggiEuro($('#x').value); if (x == null) return $('#rx').textContent = ''; mio = Math.min(99, Math.max(0, Math.floor(100 * RD.rango(x)))); const n = Math.min(99, Math.round(100 * RD.rango(x))); $('#rx').innerHTML = `ne superi <b>${n}</b>.`; cento(); }; $('#x').oninput = io;
+/* comuni per regione */
+const VM = C.filter(c => c[3][j] != null && c[3][0] >= 300).map(c => c[3][j]).sort((p, q) => p - q);
+let PU = []; const rs = regioni.slice().sort((a, b) => vr(b)[j] - vr(a)[j]);
+function sciame() { const cv = $('#sc'), tel = cv.clientWidth < 700, rh = tel ? 30 : 38, H = 20 * rh + 40, [g, W] = tela(cv, H), l = tel ? 112 : 190, a = VM[0] * .97, b = ult(VM) * 1.01, X = v => l + (Math.min(Math.max(v, a), b) - a) / (b - a) * (W - l - 14); PU = [];
+  for (let v = 10000; v <= 30000; v += 5000) { g.fillStyle = '#d9dfdd'; g.fillRect(X(v), 24, 1, H - 40); if (!tel || v % 10000 === 0) scrivi(g, mig(v) + ' €', X(v), 15, 400, 14, 'center', '#53625e'); }
+  rs.forEach((r, i) => { const y = 24 + rh * (i + .5); scrivi(g, breve(r).replace(tel ? 'Friuli-Venezia Giulia' : '~', 'Friuli-V. G.').replace(tel ? 'Trentino-Alto Adige' : '~', 'Trentino-A. A.'), l - 14, y + 5, 600, tel ? 13 : 16, 'right');
+    C.filter(c => regDi(c) === r && c[3][j] != null && c[3][0] >= 300).sort((p, q) => q[3][0] - p[3][0]).forEach(c => { const ra = Math.min(1.2 + Math.sqrt(c[3][0]) / (tel ? 90 : 62), rh * .62), s = ((c[0] * 7919) % 97) / 97 - .5, p = { c, x: X(c[3][j]), y: y + s * Math.max(rh * .72 - 2 * ra, 0), r: ra }; PU.push(p); g.globalAlpha = .62; g.fillStyle = clv(c[3][j]); g.beginPath(); g.arc(p.x, p.y, ra, 0, 7); g.fill(); }); g.globalAlpha = 1; g.fillStyle = '#16211f'; g.fillRect(X(vr(r)[j]) - 1.5, y - rh * .42, 3, rh * .84); }); }
+suggerisci($('#sc'), (x, y) => { let m = null, d = 4; for (const p of PU) { const e = Math.hypot(p.x - x, p.y - y) - p.r; if (e < d || (e < 0 && p.r < m?.r)) { d = Math.min(d, Math.max(e, 0)); m = p; } } return m; }, p => `<b>${esc(p.c[1])}</b> (${p.c[2]})<br>${euro(p.c[3][j])}`, p => location.href = 'territori.html#c=' + p.c[0]);
+$('#cs').innerHTML = CSVF.map(f => '<li>' + scarica(f) + '</li>').join('');
+const tutto = () => { punte(); quadrati(); io(); sciame(); puntiPov($('#pv')); }; apri(C.find(c => c[1] === 'Macerata')); ricarica(tutto);
+if (!matchMedia('(prefers-reduced-motion:reduce)').matches && !location.search) { const t0 = performance.now(); const passo = t => { const q = Math.min((t - t0) / 1100, 1); cresci = 1 - Math.pow(1 - Math.max(q, 0), 3); if (q >= 1) cresci = 1; punte(); if (q < 1) requestAnimationFrame(passo); }; requestAnimationFrame(passo); }
