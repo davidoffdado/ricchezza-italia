@@ -10,10 +10,10 @@ const ART = { il: ["l'", 'lo '], nel: ["nell'", 'nello '], dal: ["dall'", 'dallo
 const art = (a, p, t = x => x) => (/^(8|11(?!\d))/.test(p) ? ART[a][0] : /^0/.test(p) ? ART[a][1] : a + ' ') + t(p);
 const milaE = v => num(v / 1000, v % 1000 ? 1 : 0) + ' mila', gr = p => `<b>${p}</b>`;
 const breve = s => s.split('/')[0], ult = a => a[a.length - 1], esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const PAG = [['index.html', "l'Italia in breve"], ['territori.html', 'comuni, province, regioni'], ['tempo.html', 'nel tempo'], ['guida.html', 'guida: indici e limiti'], ['guida.html#dati', 'dati e fonti']];
+const PAG = [['index.html', "l'Italia in breve"], ['territori.html', 'comuni, province, regioni'], ['chi.html', 'chi ha di più'], ['poverta.html', 'povertà'], ['tempo.html', 'nel tempo'], ['guida.html', 'guida: indici e limiti'], ['guida.html#dati', 'dati e fonti']];
 (() => { const qui = location.pathname.split('/').pop() || 'index.html';
   $('.side').innerHTML = `<a class="side-nome" href="index.html">Ricchezza Italia</a><div class="side-chi">redditi, patrimoni e disuguaglianze</div><nav aria-label="Pagine">${PAG.map(([h, t]) => `<a href="${h}"${h === qui ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>`;
-  $('main').insertAdjacentHTML('beforeend', `<footer>Un progetto di <a href="https://www.davidruffini.com">David Ruffini</a>. Elaborazioni su dati MEF, Istat, Banca d'Italia, BCE, World Inequality Database. Redditi: anno d'imposta ${I.anno}. Patrimoni: ${ult(I.bce.trim).replace(/(\d+)-Q(\d)/, (_, a, q) => q + '° trimestre ' + a)}. <a href="guida.html#limiti">Limiti</a>, <a href="https://github.com/davidoffdado/ricchezza-italia">codice</a>.</footer>`); })();
+  $('main').insertAdjacentHTML('beforeend', `<footer>Un progetto di <a href="https://www.davidruffini.com">David Ruffini</a>. Elaborazioni su dati MEF, Istat, Banca d'Italia, BCE, Eurostat, World Inequality Database. Redditi: anno d'imposta ${I.anno}. Patrimoni: ${ult(I.bce.trim).replace(/(\d+)-Q(\d)/, (_, a, q) => q + '° trimestre ' + a)}. <a href="guida.html#limiti">Limiti</a>, <a href="https://github.com/davidoffdado/ricchezza-italia">codice</a>.</footer>`); })();
 const reale = (v, anno) => v == null ? null : v * I.ipca[I.anno] / I.ipca[anno];
 
 /* linee(el, {serie:[{nome, col, punti:[[x,y]], tratt}], fy, fx, min0, h}) : una sola scala, croce e riquadro al passaggio, tabella sotto */
@@ -25,7 +25,7 @@ function linee(el, o) {
   const g = (b - a) / 4, p10 = Math.pow(10, Math.floor(Math.log10(g))), passo = [1, 2, 2.5, 5, 10].map(k => k * p10).find(k => k >= g); a = Math.floor(a / passo + 1e-9) * passo; b = Math.ceil(b / passo - 1e-9) * passo;
   const X = x => m.l + (x - xs[0]) / (ult(xs) - xs[0] || 1) * (W - m.l - m.r), Y = y => H - m.b - (y - a) / (b - a) * (H - m.t - m.b);
   let h = ''; for (let y = a; y <= b + passo / 9; y += passo) h += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(y)}" y2="${Y(y)}" stroke="${y === 0 ? '#111' : '#e4e4e4'}"/><text x="${m.l - 6}" y="${Y(y) + 4}" text-anchor="end">${(o.fa || fy)(+y.toFixed(6))}</text>`;
-  const nt = Math.max(2, Math.floor((W - m.l - m.r) / 70)), i0 = Math.floor(xs[0]), i1 = Math.floor(ult(xs)), st = [1, 2, 5, 10, 20].find(k => (i1 - i0) / k <= nt);
+  const nt = Math.max(2, Math.floor((W - m.l - m.r) / 70)), i0 = Math.floor(xs[0]), i1 = Math.floor(ult(xs)), st = [1, 2, 3, 5, 10, 20].find(k => (i1 - i0) / k <= nt);
   for (let x = Math.ceil(xs[0] / st) * st; x <= ult(xs); x += st) h += `<text x="${X(x)}" y="${H - 6}" text-anchor="middle">${x}</text>`;
   s.forEach(k => { h += `<path d="M${k.punti.map(p => X(p[0]).toFixed(1) + ',' + Y(p[1]).toFixed(1)).join('L')}" fill="none" stroke="${k.col}" stroke-width="2" stroke-linejoin="round"${k.tratt ? ' stroke-dasharray="5 4"' : ''}/>`; });
   const et = s.map(k => ({ n: k.nome, y: Y(ult(k.punti)[1]), y0: Y(ult(k.punti)[1]), x: X(ult(k.punti)[0]), c: k.col })).sort((p, q) => p.y - q.y);
@@ -45,3 +45,5 @@ function linee(el, o) {
 }
 const ridisegna = f => { f(); let w = innerWidth, t; addEventListener('resize', () => { if (innerWidth === w) return; w = innerWidth; clearTimeout(t); t = setTimeout(f, 150); }); };
 const leggiEuro = s => { let t = String(s).replace(/[€\s]/g, ''); t = t.replace(/\.(?=\d{3}(\D|$))/g, '').replace(',', '.'); const v = parseFloat(t); return isFinite(v) ? v : null; };
+/* barre orizzontali con il valore scritto accanto: voci [[nome, valore]], tutte con lo stesso massimo se dato */
+function barre(el, voci, f, col = '#2a78d6', max) { const m = max || Math.max(...voci.map(v => v[1])); el.innerHTML = `<table class="barre"><tbody>${voci.map(([n, v]) => `<tr><td>${esc(n)}</td><td><span class="ba" style="width:${Math.max(72 * v / m, .5)}%;background:${col}"></span> ${f(v)}</td></tr>`).join('')}</tbody></table>`; }

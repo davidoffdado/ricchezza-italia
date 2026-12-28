@@ -1,5 +1,5 @@
 const C = window.COMUNI, perId = new Map(C.map(c => [c[0], c])), K = I.campi, ix = k => K.indexOf(k), CM = '#2a78d6', CR = '#eb6834', CI = '#888';
-const INDICI = [['media', 'Reddito medio', euro], ['p50', 'Reddito mediano', euro], ['gini', 'Indice di Gini', v => num(v, 3)], ['p10', '10° percentile (sotto c\'è il 10% più povero)', euro], ['p90', 'Soglia per il 10% più ricco', euro], ['p99', 'Soglia per l\'1% più ricco', euro],
+const INDICI = [['media', 'Reddito medio', euro], ['p50', 'Reddito mediano', euro], ['gini', 'Indice di Gini', v => num(v, 3)], ['p25', 'Sotto questa cifra sta un contribuente su quattro', euro], ['p90', 'Soglia per il 10% più ricco', euro], ['p99', 'Soglia per l\'1% più ricco', euro],
   ['quota50', 'Quota della metà più povera', v => perc(v)], ['quota10', 'Quota del 10% più ricco', v => perc(v)], ['quota1', 'Quota dell\'1% più ricco', v => perc(v)]];
 const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/['’]/g, ' ').trim();
 const regioni = [...new Set(Object.values(I.province).map(p => p.regione))].sort(), nomeP = s => 'Provincia di ' + breve(I.province[s].nome);
@@ -27,7 +27,7 @@ function scheda(o) { sel = o; const v = valori(o), l = padri(o), nome = nomeDi(o
   $('#mio').oninput = io; io(); $('#si').onchange = e => { serieInd = e.target.value; storia(); }; storia();
   document.querySelectorAll('.briciole a').forEach(a => a.onclick = e => { e.preventDefault(); scheda({ t: a.dataset.t, id: a.dataset.id }); });
   bottoneZoom(); classifica(); disegna(); }
-async function storia() { const o = sel, j = ix(serieInd), [, , f] = INDICI.find(z => z[0] === serieInd), soldi = ['media', 'p50', 'p10', 'p90', 'p99'].includes(serieInd), l = padri(o);
+async function storia() { const o = sel, j = ix(serieInd), [, , f] = INDICI.find(z => z[0] === serieInd), soldi = ['media', 'p50', 'p25', 'p90', 'p99'].includes(serieInd), l = padri(o);
   if (o.t === 'c') await caricaSerie(perId.get(o.id)[2]); if (sel !== o || !$('#gs')) return;
   const mostra = l.filter(p => p === o || p.t === 'r' || p.t === 'i'), col = p => p === o ? CM : p.t === 'r' ? CR : CI;
   const s = mostra.map(p => { const a = p.t === 'c' ? window.SERIE[perId.get(p.id)[2]][p.id] : I.serie[p.id]; return { nome: p.t === 'p' ? breve(I.province[p.id].nome).slice(0, 12) + ' (prov.)' : nomeDi(p).slice(0, 19), col: col(p), punti: I.anni.map((y, i) => [y, soldi ? reale(a[j][i], y) : a[j][i]]) }; });

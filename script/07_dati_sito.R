@@ -5,8 +5,8 @@ dir.create("docs/dati/serie", recursive = TRUE, showWarnings = FALSE); dir.creat
 scrivi <- function(nome, x, file) writeLines(paste0(nome, "=", toJSON(x, auto_unbox = TRUE, digits = NA, na = "null"), ";"), file, useBytes = TRUE)
 r <- fread("dati/redditi_territori.csv.gz", na.strings = "", encoding = "UTF-8"); ana <- fread("dati/anagrafica_comuni.csv", na.strings = "", encoding = "UTF-8")
 ultimo <- max(r$anno); anni <- sort(unique(r$anno))
-campi <- c("n", "media", "p50", "gini", "p10", "p90", "p99", "quota50", "quota10", "quota1")
-arr <- function(x) { x <- copy(x); for (v in c("n", "media", "p50", "p10", "p90", "p99")) x[, (v) := round(get(v))]
+campi <- c("n", "media", "p50", "gini", "p25", "p90", "p99", "quota50", "quota10", "quota1")
+arr <- function(x) { x <- copy(x); for (v in c("n", "media", "p50", "p25", "p90", "p99")) x[, (v) := round(get(v))]
   x[, gini := round(gini, 3)]; for (v in c("quota50", "quota10", "quota1")) x[, (v) := round(100 * get(v), 1)]; x }
 s <- arr(r); base <- c("zeri", paste0("F", 1:7), paste0("Y", 1:7))
 classi <- function(x) lapply(split(x[, ..base], x$id), function(z) c(round(unlist(z[, 1:8]), 1), round(unlist(z[, 9:15]) / 1000)) |> unname())
@@ -71,7 +71,7 @@ sc <- merge(s[livello == "comune"][, pro_com := as.integer(id)], ana[, .(pro_com
 for (p in unique(sc$sigla)) scrivi(sprintf("(window.SERIE=window.SERIE||{})[%s]", toJSON(p, auto_unbox = TRUE)), serie(sc[sigla == p]), sprintf("docs/dati/serie/%s.js", p))
 
 # CSV da scaricare
-pub <- function(z) z[, .(anno, contribuenti = n, reddito_medio = media, reddito_mediano = p50, gini, p10, p90, p99, quota_50_piu_povero = quota50, quota_10_piu_ricco = quota10, quota_1_piu_ricco = quota1)]
+pub <- function(z) z[, .(anno, contribuenti = n, reddito_medio = media, reddito_mediano = p50, gini, p25, p90, p99, quota_50_piu_povero = quota50, quota_10_piu_ricco = quota10, quota_1_piu_ricco = quota1)]
 cc <- merge(s[livello == "comune"][, pro_com := as.integer(id)], ana[, .(pro_com, comune = nome, provincia = sigla, regione)], by = "pro_com")[order(pro_com, anno)]
 for (a in ultimo) fwrite(cbind(cc[anno == a, .(pro_com, comune, provincia, regione)], pub(cc[anno == a])), sprintf("docs/dati/csv/redditi_comuni_%d.csv", a), bom = TRUE)
 fwrite(cbind(cc[, .(pro_com, comune, provincia, regione)], pub(cc)), "docs/dati/csv/redditi_comuni_2000_oggi.csv.gz")

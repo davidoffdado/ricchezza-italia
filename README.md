@@ -12,6 +12,8 @@ Dalla cartella del progetto, con R (pacchetti `data.table`, `jsonlite`, `readxl`
 Rscript script/03_scarica_fonti.R aggiorna   # MEF, BCE, Istat, Eurostat, Banca d'Italia
 Rscript script/04_redditi_territori.R        # redditi 2000-oggi per territorio
 Rscript script/05_patrimonio.R               # patrimonio: BCE e SHIW
+Rscript script/06b_gruppi.R                  # genere, età, lavoro; verifica del metodo sulle regioni
+Rscript script/06c_poverta.R                 # povertà: Istat ed Eurostat
 Rscript script/07_dati_sito.R                # scrive docs/dati
 node script/08_controllo.js                  # il sito calcola come R?
 ```
