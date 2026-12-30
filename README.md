@@ -8,7 +8,7 @@ Portale su redditi, patrimoni e disuguaglianze in Italia: media, mediana, percen
 
 Il sito è in `docs/` (HTML, CSS e JavaScript, nessuna libreria; caratteri con licenza OFL in `docs/font/`). Si apre anche con un doppio clic su `docs/index.html`.
 
-Pagine: `index` (home), `esplora` (mappa e porta d'ingresso a `quadro`, `territori`, `calcola`, `chi`, `poverta`, `tempo`), `metodo` e `guida`, `informazioni`, `storie` (con `notte`, `banconota`, `discesa`). Il menu è in `js/comune.js`, mappe e testi del metodo in `js/visivo.js`.
+Pagine: `index` (home), `esplora` (domande, strumenti, confronto e mappa: porta d'ingresso a `reddito`, `patrimonio`, `poverta`, `territori`, `calcola`), `dati` (file da scaricare), `metodo` e `guida`, `informazioni`, `storie` (con `notte`, `banconota`, `discesa`). `quadro`, `chi` e `tempo` sono vecchi indirizzi che rimandano alle pagine nuove. Il menu è in `js/comune.js`, mappe e testi del metodo in `js/visivo.js`.
 
 ## Aggiornare i dati
 
@@ -22,6 +22,7 @@ Rscript script/06b_gruppi.R                  # genere, età, lavoro; verifica de
 Rscript script/06c_poverta.R                 # povertà: Istat ed Eurostat
 Rscript script/07_dati_sito.R                # scrive docs/dati
 node script/08_controllo.js                  # il sito calcola come R?
+python script/09_dati_scaricabili.py          # CSV, zip e pagina docs/dati.html
 ```
 
 `01` e `02` scaricano e puliscono le serie del World Inequality Database (una volta l'anno). `06_mappa.R` serve solo se cambiano i confini: legge gli shapefile Istat 2025, da scaricare a parte. Se il MEF pubblica un nuovo anno con comuni nuovi va aggiornato `dati/raccordo_comuni_2026.csv`.
